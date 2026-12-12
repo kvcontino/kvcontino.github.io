@@ -118,4 +118,13 @@ year,payer,metric,value,source_url
 2021,all_payer,cms_scale_enforcement,waived_2021_10_12,https://gmcboard.vermont.gov/ACO/OneCareVermont
 2020,all_payer,primary_care_practices_threatened_exit_count,14,https://vtdigger.org/2020/08/25/independent-doctors-are-dropping-out-of-onecare-health-reform-effort/
 2020,all_payer,primary_care_pmpm_prior_usd,3.25,https://vtdigger.org/2020/08/25/independent-doctors-are-dropping-out-of-onecare-health-reform-effort/
-</content>
+2025,medicare,settlement_payment_usd,8601091,https://gmcboard.vermont.gov/sites/gmcb/files/documents/PY%202025%20VTAPM%20Final%20Shared%20Savings%206M_GMCB.pdf
+2025,medicare,advanced_shared_savings_usd,10354646,https://gmcboard.vermont.gov/sites/gmcb/files/documents/PY%202025%20VTAPM%20Final%20Shared%20Savings%206M_GMCB.pdf
+2025,medicare,net_earned_after_advance_and_quality_usd,-1753555,https://gmcboard.vermont.gov/sites/gmcb/files/documents/PY%202025%20VTAPM%20Final%20Shared%20Savings%206M_GMCB.pdf
+2025,medicare,quality_score_pct,71.25,https://gmcboard.vermont.gov/sites/gmcb/files/documents/PY%202025%20VTAPM%20Final%20Shared%20Savings%206M_GMCB.pdf
+2025,medicare,risk_corridor_pct,3,https://gmcboard.vermont.gov/sites/gmcb/files/documents/PY%202025%20VTAPM%20Final%20Shared%20Savings%206M_GMCB.pdf
+2025,medicare,benchmark_attrition_adjusted_ex_advance_usd,577423837,https://gmcboard.vermont.gov/sites/gmcb/files/documents/PY%202025%20VTAPM%20Final%20Shared%20Savings%206M_GMCB.pdf
+2025,medicare,part_ab_expenditures_usd,578346019,https://gmcboard.vermont.gov/sites/gmcb/files/documents/PY%202025%20VTAPM%20Final%20Shared%20Savings%206M_GMCB.pdf
+2025,medicare,spending_vs_benchmark_ex_advance_usd,-922182,https://gmcboard.vermont.gov/sites/gmcb/files/documents/PY%202025%20VTAPM%20Final%20Shared%20Savings%206M_GMCB.pdf
+2025,medicare,aipbp_fee_reductions_usd,289951391,https://gmcboard.vermont.gov/sites/gmcb/files/documents/PY%202025%20VTAPM%20Final%20Shared%20Savings%206M_GMCB.pdf
+2025,medicare,aligned_beneficiaries_dec,48009,https://gmcboard.vermont.gov/sites/gmcb/files/documents/PY%202025%20VTAPM%20Final%20Shared%20Savings%206M_GMCB.pdf
