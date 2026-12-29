@@ -239,8 +239,12 @@ select.select-sm { min-width: 110px; font-size: 11px; padding: 4px 24px 4px 8px;
 }
 .ms-trigger:hover { border-color: var(--accent-blue); }
 .ms-label { flex: 1; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Hung off .ms-container, so an open menu travels with its trigger whether or
+   not the bar is sticky. */
 .ms-panel {
-  position: fixed;
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
   background: var(--bg-3);
   border: 1px solid var(--border-2);
   border-radius: var(--radius);
@@ -522,13 +526,17 @@ select.select-sm { min-width: 110px; font-size: 11px; padding: 4px 24px 4px 8px;
   .filter-inner { gap: 12px; }
   .chart-container { height: 260px; }
 }
-/* The filter row is about 1,300px of controls that never shrink. Tighter gaps
-   carry it to 1,240px. Below that it wraps onto as many lines as it needs. A wrapped bar has no fixed height, so
-   it also stops being sticky: on a phone it would cover half the screen, and
-   anything positioned off --filter-h would be wrong. */
-@media (max-width: 1340px) { .filter-inner { gap: 12px; } }
-@media (max-width: 1240px) {
-  .filter-bar { position: static; }
+/* The filter row is controls that never shrink, and the CMS-64 metric is the
+   widest: 1,351px, or 1,295px with tighter gaps. The breakpoints sit about
+   25px above each so a visible scrollbar does not tip it over. Below the second
+   the row wraps onto as many lines as it needs. A wrapped bar has no fixed
+   height, so it also stops being sticky: on a phone it would cover half the
+   screen, and anything positioned off --filter-h would be wrong. It stays
+   `relative`, not `static`, so its z-index still holds an open menu under the
+   header. */
+@media (max-width: 1380px) { .filter-inner { gap: 12px; } }
+@media (max-width: 1320px) {
+  .filter-bar { position: relative; top: auto; }
   .error-banner { top: var(--header-h); }
   .filter-inner { height: auto; flex-wrap: wrap; row-gap: 10px; padding-top: 10px; padding-bottom: 10px; }
 }
@@ -538,7 +546,7 @@ select.select-sm { min-width: 110px; font-size: 11px; padding: 4px 24px 4px 8px;
   .filter-divider { display: none; }
   .dashboard-main { padding: 12px 12px 32px; }
   .header-inner { padding: 0 12px; }
-  .filter-inner { padding: 0 12px; }
+  .filter-inner { padding: 10px 12px; }
   .site-header h1 { font-size: 13px; }
   .header-meta { display: none; }
 }

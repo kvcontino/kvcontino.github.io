@@ -218,7 +218,7 @@ function refreshPeriodSelectorsForMetric(metric) {
 // ── Panel descriptions ────────────────────────────────────────────────────────
 const PANEL_DESCRIPTIONS = {
   enrollment: {
-    trend: `Monthly state Medicaid &amp; CHIP enrollment. Source: <a href="https://data.medicaid.gov" target="_blank" rel="noopener">data.medicaid.gov</a> — CMS T-MSIS enrollment file (DKAN API, UUID 6165f45b). Final reports only. Covers all 50 states + DC. Data typically lags 3–6 months.`,
+    trend: `Monthly state Medicaid &amp; CHIP enrollment. Source: <a href="https://data.medicaid.gov" target="_blank" rel="noopener">data.medicaid.gov</a> — CMS Performance Indicator dataset (DKAN API, UUID 6165f45b). Final reports only. Covers all 50 states + DC. Data typically lags 3–6 months.`,
     snapshot: `Point-in-time enrollment count by state. Select a reporting month above. Per-capita toggle divides by 2023 Census population estimates.`,
     change: `Percent change in enrollment between two selected months. Diverging scale: orange = decline, blue = increase.`
   },

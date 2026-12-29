@@ -33,6 +33,8 @@ Paths given in the project spec that 404'd, and what was used instead. Each subs
 
 ### group: api
 
+<div class="tablewrap" markdown="1">
+
 | file | bytes | sha256 | retrieved (UTC) | source URL |
 |---|---:|---|---|---|
 | `api/acs_b01001_county.csv` | 785,489 | `cbd0d34a084b9c9a…` | 2026-07-25T21:47:31+00:00 | (assembled from paginated API calls — see data/raw/fetch_log.jsonl for every request) |
@@ -45,7 +47,11 @@ Paths given in the project spec that 404'd, and what was used instead. Each subs
 | `api/ssa_retired_workers_county.csv` | 92,061 | `ce575cec445b5fe5…` | 2026-07-26T04:19:25+00:00 | (assembled from paginated API calls — see data/raw/fetch_log.jsonl for every request) |
 | `api/usaleep_tract_lifetables.csv` | 60,931,904 | `8b12856193bb80e1…` | 2026-07-26T04:30:52+00:00 | (assembled from paginated API calls — see data/raw/fetch_log.jsonl for every request) |
 
+</div>
+
 ### group: geo
+
+<div class="tablewrap" markdown="1">
 
 | file | bytes | sha256 | retrieved (UTC) | source URL |
 |---|---:|---|---|---|
@@ -54,7 +60,11 @@ Paths given in the project spec that 404'd, and what was used instead. Each subs
 | `geo/cb_2023_us_state_20m.zip` | 186,432 | `0fd2d6562708ff81…` | 2026-07-25T19:54:11+00:00 | https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_state_20m.zip |
 | `geo/list1_2023.xlsx` | 143,798 | `952c4b1e78acbb54…` | 2026-07-25T19:54:11+00:00 | https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2023/delineation-files/list1_2023.xlsx |
 
+</div>
+
 ### group: layouts
+
+<div class="tablewrap" markdown="1">
 
 | file | bytes | sha256 | retrieved (UTC) | source URL |
 |---|---:|---|---|---|
@@ -67,7 +77,11 @@ Paths given in the project spec that 404'd, and what was used instead. Each subs
 | `layouts/NC-EST2025-AGESEX-RES.pdf` | 134,688 | `98a8e75c364ef428…` | 2026-07-25T19:54:11+00:00 | https://www2.census.gov/programs-surveys/popest/technical-documentation/file-layouts/2020-2025/NC-EST2025-AGESEX-RES.pdf |
 | `layouts/SC-EST2025-ALLDATA6.pdf` | 141,943 | `c1579d41c92e9b12…` | 2026-07-25T19:54:11+00:00 | https://www2.census.gov/programs-surveys/popest/technical-documentation/file-layouts/2020-2025/SC-EST2025-ALLDATA6.pdf |
 
+</div>
+
 ### group: primary
+
+<div class="tablewrap" markdown="1">
 
 | file | bytes | sha256 | retrieved (UTC) | source URL |
 |---|---:|---|---|---|
@@ -130,6 +144,8 @@ Paths given in the project spec that 404'd, and what was used instead. Each subs
 | `popest/co-est2025-alldata.csv` | 2,071,735 | `4f5a499d851e2cb4…` | 2026-07-25T19:53:40+00:00 | https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv |
 | `popest/nc-est2025-agesex-res.csv` | 18,282 | `6436d4f6972d415c…` | 2026-07-25T19:53:40+00:00 | https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv |
 | `popest/sc-est2025-alldata6.csv` | 13,786,782 | `505fd45bfb15b96c…` | 2026-07-25T19:53:40+00:00 | https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/asrh/sc-est2025-alldata6.csv |
+
+</div>
 
 ## Full SHA256
 

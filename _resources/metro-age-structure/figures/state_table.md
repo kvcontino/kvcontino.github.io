@@ -6,6 +6,8 @@ description: "Median age, county interquartile ranges, prime-age median and OADR
 
 <p class="meta"><a href="/_resources/metro-age-structure/report.html">&larr; back to the technical report</a></p>
 
+<div class="tablewrap" markdown="1">
+
 | state | median age | county p25–p75 | prime-age median | OADR | county OADR p25–p75 |
 |---|---:|---|---:|---:|---|
 | Utah | 32.6 | 33.6–40.2 | 41.8 | 0.266 | 0.303–0.459 |
@@ -59,3 +61,5 @@ description: "Median age, county interquartile ranges, prime-age median and OADR
 | New Hampshire | 44.1 | 44.0–49.7 | 45.3 | 0.449 | 0.452–0.560 |
 | Vermont | 44.4 | 44.9–48.4 | 45.4 | 0.490 | 0.488–0.586 |
 | Maine | 44.9 | 45.4–49.3 | 45.3 | 0.491 | 0.484–0.617 |
+
+</div>
