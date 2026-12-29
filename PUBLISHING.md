@@ -167,8 +167,8 @@ for f in (find _site -name '*.html')
 end | sort -rn | head
 ```
 
-The Medicaid Data Catalog has no card: it is served from a separate repository,
-so its `<head>` is not ours to edit.
+The Medicaid Data Catalog is served from a separate repository, so its tags are
+written by hand in that repo's `index.html`. The card itself is built here.
 
 ---
 
@@ -404,7 +404,7 @@ grep -rL goatcounter _site --include=*.html
 | `index.html` | About |
 | `posts.html` | `/posts/` index — honours `draft: true` |
 | `_posts/` | blog posts; **filename date is load-bearing** |
-| `_pages/presentations.html` | Projects list — hand-maintained |
+| `_pages/presentations.html` | Projects list — generated from `_data/projects.yml` |
 | `_resources/<slug>/` | standalone project pages |
 | `_ideas/` | scratch, to-do list, typography specimen — **Jekyll ignores this** |
 | `_drafts/` | a real Jekyll collection: every file is parsed as a post. Put scratch in `_ideas/`, never here |
