@@ -428,6 +428,8 @@
 
       drawMap(geo, '_chgA', '_p00', '_p20',  extA, 'wrap-a', 'leg-a', '2000', '2020',     topBottom('_chgA'), 'note-a');
       drawMap(geo, '_chgB', '_p20', '_pACS', extB, 'wrap-b', 'leg-b', '2020', '2024 ACS', topBottom('_chgB'), 'note-b');
+      // Drawn, so clear the loading list. After the draw, so an error still shows.
+      document.getElementById('status').style.display = 'none';
 
     } catch(err) {
       console.error('Processing error:', err);

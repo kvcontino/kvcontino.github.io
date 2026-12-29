@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>North Country & Adirondack Population Change v2</title>
+<title>North Country & Adirondack Population Change</title>
 <!-- Open Graph. This page has its own <head> and never passes through
      _layouts/default.html, so jekyll-seo-tag never runs here and
      these are written out by hand. Absolute urls are required: link scrapers do
@@ -420,6 +420,8 @@
 
       drawMap(geo, '_chgA', '_p00', '_p20',  EXT, 'wrap-a', 'leg-a', '2000', '2020',     topBottom('_chgA'), 'note-a');
       drawMap(geo, '_chgB', '_p20', '_pACS', EXT, 'wrap-b', 'leg-b', '2020', '2024 ACS', topBottom('_chgB'), 'note-b');
+      // Drawn, so clear the loading list. After the draw, so an error still shows.
+      document.getElementById('status').style.display = 'none';
 
     } catch(err) {
       console.error('Processing error:', err);
