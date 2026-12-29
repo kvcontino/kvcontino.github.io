@@ -281,8 +281,8 @@ layout: null
   <b>State Drug Utilization Data (SDUD)</b> is filed with CMS by every state
   Medicaid agency under the Medicaid Drug Rebate Program and published quarterly at
   data.medicaid.gov. Each row is a state &times; NDC &times; quarter: units reimbursed,
-  prescriptions, and total amount reimbursed. This page uses the 2025 annual file with
-  fee-for-service and managed-care utilization combined. Amounts are pre-rebate, so they measure
+  prescriptions, and total amount reimbursed. This page uses the annual files for 2015
+  through 2025, with fee-for-service and managed-care utilization combined. Amounts are pre-rebate, so they measure
   what the pharmacy was paid, while federal and supplemental rebates settle separately and never
   enter the file. Suppression applies at ten or fewer claims, which thins less frequently
   prescribed drugs in smaller states.</span></span> and Average Drug Acquisition Cost<span class="fn"><span class="fn-note">
@@ -326,11 +326,12 @@ layout: null
   </div>
 
   <h2 id="trend">State and national reimbursement trends</h2>
-  <p>The national spread increased slightly from <b id="tr-first">&mdash;</b> over cost in 2015
-  Q1 to <b id="tr-last">&mdash;</b> in 2025 Q4. NADAC&rsquo;s data coverage drops from 86% of
-  reimbursed dollars to 75% over the same period, so the basket of drugs priced within that
-  total is somewhat diminished. Holding the drug set fixed removes the apparent decline
-  entirely.</p>
+  <p>Across all matched drugs, the national spread appears to decline slightly, from
+  <b id="tr-all-first">&mdash;</b> over cost in 2015 Q1 to <b id="tr-all-last">&mdash;</b> in
+  2025 Q4. NADAC&rsquo;s data coverage drops from 86% of reimbursed dollars to 75% over the same
+  period, so the basket of drugs priced within that total is somewhat diminished. Holding the
+  drug set fixed removes the apparent decline entirely: the spread increases slightly, from
+  <b id="tr-first">&mdash;</b> to <b id="tr-last">&mdash;</b>.</p>
   <div class="scale" style="margin-bottom:0.4rem">
     <div class="ends"><span>Window</span><span></span><span>Overlay a state</span></div>
   </div>
@@ -439,9 +440,10 @@ layout: null
   </div>
 
   <h2>Method</h2>
-  <p>SDUD 2025 annual file (fee-for-service plus managed care utilization combined), aggregated to
-  state &times; NDC, joined to the NADAC rate used at the end of the quarter each line was
-  billed in. Drug names are the FDA product name from the MDRP product-list file. Package-size and
+  <p>SDUD annual files for 2015 through 2025 (fee-for-service plus managed care utilization
+  combined), aggregated to state &times; NDC &times; quarter, joined to the NADAC rate used at the
+  end of the quarter each line was billed in. The trends use all eleven years; the state and drug
+  comparisons use 2025 alone. Drug names are the FDA product name from the MDRP product-list file. Package-size and
   dose-strength variants of the same brand are summed together. Spread = reimbursed dollars
   &minus; (units &times; NADAC rate); percent spread is that gap over the acquisition-cost
   total.</p>
@@ -850,6 +852,8 @@ layout: null
   }
   document.getElementById('tr-first').textContent = fmtPct(panel.national[0].fixed);
   document.getElementById('tr-last').textContent  = fmtPct(panel.national[panel.national.length - 1].fixed);
+  document.getElementById('tr-all-first').textContent = fmtPct(panel.national[0].all);
+  document.getElementById('tr-all-last').textContent  = fmtPct(panel.national[panel.national.length - 1].all);
 
   let trFrom = 2015;
   function drawTrend() {
