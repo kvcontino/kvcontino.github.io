@@ -72,8 +72,11 @@ one.
 > shading assembled into an isometric cube. Each was geometrically fine.
 
 A new entry goes out **on the site's one feed**, alongside posts — see below.
-The index's "last updated" line comes from the newest `date:` in the YAML, so
-it maintains itself.
+
+When a project's data or findings change, add or bump **`updated: YYYY-MM-DD`** on
+its entry. The index shows it beside the original date, and the "last updated"
+line uses the newest `date:` or `updated:` in the file. The feed ignores it, so
+subscribers are not told about an old project twice. Leave styling changes out.
 
 ### The feed carries posts *and* projects
 

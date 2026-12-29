@@ -15,9 +15,14 @@ description: "Longer work: maps, models and data tools."
   Computed with `sort | last` rather than taken from the first entry, because
   the YAML file's order is manual and this must stay true if an entry is ever
   filed in the wrong place.
+
+  `updated:` counts too, where an entry has one. Without it the line said
+  September while a December rebuild was live. Built as strings because Liquid
+  cannot take the maximum of two different keys.
 {% endcomment %}
-{% assign latest = site.data.projects | sort: "date" | last %}
-<p class="updated">Last updated {{ latest.date | date: "%-d %B %Y" }}. New work is announced on the <a href="/feed.xml">feed</a>, which carries projects as well as posts.</p>
+{% capture stamps %}{% for p in site.data.projects %}{{ p.updated | default: p.date | date: "%Y-%m-%d" }}{% unless forloop.last %},{% endunless %}{% endfor %}{% endcapture %}
+{% assign latest = stamps | split: "," | sort | last %}
+<p class="updated">Last updated {{ latest | date: "%-d %B %Y" }}. New work is announced on the <a href="/feed.xml">feed</a>, which carries projects as well as posts.</p>
 
 {% comment %}
   Content lives in _data/projects.yml, not here. Two reasons. It keeps the
@@ -41,7 +46,7 @@ description: "Longer work: maps, models and data tools."
     {% endcomment %}
     <span class="projectmark">{% include project-mark.html mark=p.mark %}</span>
     <span class="projectbody">
-      <time datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: "%Y-%m-%d" }}</time>
+      <time datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: "%Y-%m-%d" }}{% if p.updated %} &middot; updated {{ p.updated | date: "%Y-%m-%d" }}{% endif %}</time>
       <a href="{{ p.url }}">{{ p.title }}</a>
       {% if p.blurb %}<span class="postnote">{{ p.blurb }}</span>{% endif %}
     </span>
