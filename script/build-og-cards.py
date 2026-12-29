@@ -105,8 +105,11 @@ body {{ width:{W}px; height:{H}px; background:{VOID}; color:{INK};
 
 def project_card(mark_svg: str, title: str, blurb: str, date: str) -> str:
     # width/height are stripped off the lifted SVG so the CSS below can size it;
-    # the viewBox carries the geometry, so nothing is distorted.
-    mark = re.sub(r'\s(width|height)="[^"]*"', "", mark_svg, count=2)
+    # the viewBox carries the geometry, so nothing is distorted. Only inside the
+    # opening tag: the marks carry neither attribute there, and a strip over the
+    # whole string took them off the first <rect> and erased it.
+    root, rest = mark_svg.split(">", 1)
+    mark = re.sub(r'\s(width|height)="[^"]*"', "", root) + ">" + rest
     return shell(
         f"""<div class="row">
   <div class="markwrap">{mark}</div>
