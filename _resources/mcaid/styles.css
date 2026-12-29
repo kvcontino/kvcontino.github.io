@@ -522,7 +522,20 @@ select.select-sm { min-width: 110px; font-size: 11px; padding: 4px 24px 4px 8px;
   .filter-inner { gap: 12px; }
   .chart-container { height: 260px; }
 }
+/* The filter row is about 1,300px of controls that never shrink. Tighter gaps
+   carry it to 1,240px. Below that it wraps onto as many lines as it needs. A wrapped bar has no fixed height, so
+   it also stops being sticky: on a phone it would cover half the screen, and
+   anything positioned off --filter-h would be wrong. */
+@media (max-width: 1340px) { .filter-inner { gap: 12px; } }
+@media (max-width: 1240px) {
+  .filter-bar { position: static; }
+  .error-banner { top: var(--header-h); }
+  .filter-inner { height: auto; flex-wrap: wrap; row-gap: 10px; padding-top: 10px; padding-bottom: 10px; }
+}
 @media (max-width: 640px) {
+  .filter-group { flex-wrap: wrap; max-width: 100%; }
+  .metric-tab { padding: 5px 9px; }
+  .filter-divider { display: none; }
   .dashboard-main { padding: 12px 12px 32px; }
   .header-inner { padding: 0 12px; }
   .filter-inner { padding: 0 12px; }

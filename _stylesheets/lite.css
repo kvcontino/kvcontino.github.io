@@ -480,8 +480,11 @@ figcaption strong {
    across the full breakout width and read as a layout accident. Now the table
    sizes to its content between two bounds: never narrower than the prose
    measure, so a small table shares the text column's edges, and never wider
-   than the breakout, past which the wrapper scrolls. */
-.tablewrap { overflow-x: auto; margin: 2.4em 0; width: fit-content; max-width: var(--measure-wide); -webkit-overflow-scrolling: touch; }
+   than the breakout, past which the wrapper scrolls. The 100% matters on a
+   phone: fit-content will not go below the table's min-content width, so
+   without it a table wider than the screen pushed the whole page sideways
+   instead of scrolling inside its wrapper. */
+.tablewrap { overflow-x: auto; margin: 2.4em 0; width: fit-content; max-width: min(100%, var(--measure-wide)); -webkit-overflow-scrolling: touch; }
 /* The wrapper now draws the closing rule, so the last row must not draw one
    too — two hairlines a few pixels apart read as a mistake, not a border. */
 :is(table.data, .tablewrap table) tbody tr:last-child td { border-bottom: 0; }
