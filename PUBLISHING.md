@@ -108,6 +108,7 @@ Two things to know when editing the template:
 ```fish
 script/check-site.sh              # build, then check
 script/check-site.sh --selftest   # prove the checks can still FAIL
+script/check-site.sh --no-widths  # skip the browser sweep, about 25 s
 ```
 
 `--selftest` poisons a page in `_site/` per check, asserts the suite exits
@@ -117,6 +118,12 @@ reporting `ok`**, and a check that cannot fail looks exactly like one that
 passes. Each probe picks its own page — the first version used one page for all
 of them and declared two checks broken that were merely being run somewhere
 they did not apply.
+
+The last check opens every built page in a browser and reports any that scroll
+sideways between 360 and 1536px. It takes its pages from `_site/` and its extra
+widths from the CSS breakpoints, so a new page or a new rule needs no upkeep.
+To run it on the published site:
+`script/check-widths.py https://kvcontino.github.io`.
 
 The em-dash count **reports and never fails**: the standing preference is
 em-dashes out of authored prose and kept in verbatim quotes, but the

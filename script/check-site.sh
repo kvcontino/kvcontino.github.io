@@ -15,6 +15,7 @@
 #   script/check-site.sh --no-build   # check an existing _site/
 #   script/check-site.sh --drafts     # ALSO build with --drafts and check that
 #   script/check-site.sh --selftest   # prove the checks can FAIL, then exit
+#   script/check-site.sh --no-widths  # skip the browser sweep (about 25 s)
 #
 # Exit 0 = clean, 1 = findings. Intended for CI as well as by hand.
 #
@@ -26,13 +27,14 @@
 set -uo pipefail
 
 cd "$(dirname "${BASH_SOURCE[0]}")/.." || exit 2
-BUILD=1; DRAFTS=0; SELFTEST=0; LIVE=0
+BUILD=1; DRAFTS=0; SELFTEST=0; LIVE=0; WIDTHS=1
 for a in "$@"; do
   case "$a" in
     --no-build) BUILD=0 ;;
     --drafts)   DRAFTS=1 ;;
     --selftest) SELFTEST=1 ;;
     --live)     LIVE=1; BUILD=0 ;;
+    --no-widths) WIDTHS=0 ;;
     *) echo "unknown flag: $a" >&2; exit 64 ;;
   esac
 done
@@ -134,9 +136,22 @@ elif mode == "inkfaint": h = h.replace("color:var(--ink-2)", "color:var(--ink-fa
 elif mode == "ogdup":
     h = h.replace('<meta property="og:image"',
                   '<meta property="og:image" content="x"><meta property="og:image"', 1)
+elif mode == "wide":     h = h.replace("</body>", '<div style="width:2000px">x</div></body>', 1)
 open(f, "w", encoding="utf-8").write(h)
 PY
-    if bash "$0" --no-build >/dev/null 2>&1; then
+    # The width sweep needs a browser and 25 s, so only its own probe runs it --
+    # and that probe must see the finding by name. A sweep that could not start
+    # also exits non-zero, which would otherwise pass for detection.
+    if [ "$2" = wide ]; then
+      # Captured, not piped into grep: under pipefail the suite's own exit 1 --
+      # the detection -- would make the whole pipeline read as "no match".
+      out=$(bash "$0" --no-build 2>&1)
+      if grep -qF "SCROLLS SIDEWAYS: /$(sed 's#^_site/##; s#index\.html$##' <<<"$probe_page")" <<<"$out"; then
+        printf '    detected (page named in the findings)\n'
+      else
+        printf '    NOT DETECTED — this check cannot fail\n'; st_fail=1
+      fi
+    elif bash "$0" --no-build --no-widths >/dev/null 2>&1; then
       printf '    NOT DETECTED — this check cannot fail\n'; st_fail=1
     else
       printf '    detected (suite exited non-zero)\n'
@@ -150,6 +165,7 @@ PY
   probe "duplicate og:image tag"            ogdup    'property="og:image"'
   probe "leaked draft TODO comment"         todo     '</p>'
   probe "--ink-faint used as text color"    inkfaint 'ink-faint:#'
+  probe "page wider than the screen"        wide     'lite\.css'
 
   # NO stale-share-card probe, deliberately. That check was demoted to
   # report-only on 2026-08-30 (see the "feed and share cards" section for the
@@ -557,6 +573,15 @@ print("  -> bundle exec jekyll build && uv run script/build-og-cards.py && git s
 sys.exit(bad)
 PY
 then note "ok"; else fail=1; fi
+
+# ----------------------------------------------------------------- page width
+# The only check here that opens a browser: a page that scrolls sideways has
+# perfectly good HTML. A sweep that cannot run FAILS the suite rather than
+# skipping, so a missing browser is never mistaken for a clean result.
+if [ "$WIDTHS" = 1 ]; then
+  section "page width, phone to laptop"
+  if uv run --quiet --script script/check-widths.py; then note "ok"; else fail=1; fi
+fi
 
 # ---------------------------------------------------------------- drafts build
 if [ "$DRAFTS" = 1 ]; then
