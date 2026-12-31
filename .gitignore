@@ -42,9 +42,7 @@ script/states-10m.json
 script/usmap.json
 
 # Unpublished drafts. This repo is PUBLIC, and `git add -A` would put these on
-# github.com even though Jekyll does not build _drafts/ on the live site. The
-# margin_* figures belong to the dispensing-margin draft; _resources/ IS built,
-# so committing them would also publish them. Remove each line when its piece
-# goes live.
+# github.com even though Jekyll does not build _drafts/ on the live site. A
+# draft's figures under _resources/ ARE built, so ignore them here too until
+# the piece goes live.
 _drafts/
-_resources/sdud-nadac/figures/margin_*.svg
