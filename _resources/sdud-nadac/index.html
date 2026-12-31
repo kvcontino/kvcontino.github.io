@@ -22,7 +22,7 @@ layout: null
 <meta property="og:image:height" content="1260">
 <meta property="og:image:alt" content="Medicaid Drug Payment Spread — Medicaid pharmacy payments compared to pharmacy acquisition costs.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="State &times; drug cross-tab of the 2025 gap between Medicaid drug reimbursement (SDUD) and pharmacy acquisition cost (NADAC).">
+<meta name="description" content="What Medicaid pays pharmacies for drugs compared to what the drugs cost them, by state and by drug.">
 
 <!-- Themed to kvcontino.github.io (2026-09-08): black ground, warm apparatus,
      one red, square corners, no shadows -- same tokens as
@@ -277,63 +277,51 @@ layout: null
 
 <div class="wrap wide" id="content">
   <p class="dek">This page compares Medicaid pharmacy reimbursements against what pharmacies paid to
-  acquire the drug, using State Drug Utilization Data<span class="fn"><span class="fn-note">
-  <b>State Drug Utilization Data (SDUD)</b> is filed with CMS by every state
-  Medicaid agency under the Medicaid Drug Rebate Program and published quarterly at
-  data.medicaid.gov. Each row is a state &times; NDC &times; quarter: units reimbursed,
-  prescriptions, and total amount reimbursed. This page uses the annual files for 2015
-  through 2025, with fee-for-service and managed-care utilization combined. Amounts are pre-rebate, so they measure
-  what the pharmacy was paid, while federal and supplemental rebates settle separately and never
-  enter the file. Suppression applies at ten or fewer claims, which thins less frequently
-  prescribed drugs in smaller states.</span></span> and Average Drug Acquisition Cost<span class="fn"><span class="fn-note">
-  <b>National Average Drug Acquisition Cost (NADAC)</b> is CMS&rsquo;s survey of
-  what retail community pharmacies pay wholesalers, published weekly as a per-unit rate by NDC.
-  It is a national benchmark. The survey covers retail pharmacies, so it prices a 340B or
-  specialty-pharmacy channel only by approximation. Rates move through the year; each drug
-  code is priced at the rate in force at the end of the quarter it was billed in.</span></span> datasets. Nationally, the gap has barely moved over eleven years,
-  but just over half the states have shifted: 27 of 51 show a sustained change in level larger
+  acquire the drug using State Drug Utilization Data<span class="fn"><span class="fn-note">
+  <b>State Drug Utilization Data (SDUD)</b> is filed by every state Medicaid
+  agency with the Centers for Medicare &amp; Medicaid Services (CMS) and published quarterly at
+  data.medicaid.gov. Each row gives one state&rsquo;s units, prescriptions and payments for one drug
+  code (NDC) in one quarter. This page uses the annual files for 2015 through 2025 with
+  fee-for-service and managed care combined. The amounts show what the pharmacy was paid before
+  any manufacturer rebate. CMS withholds rows with ten or fewer claims, which thins the data for
+  rarely prescribed drugs in smaller states.</span></span> and National Average Drug Acquisition Cost<span class="fn"><span class="fn-note">
+  <b>National Average Drug Acquisition Cost (NADAC)</b> is a CMS survey of what
+  retail pharmacies pay wholesalers. It is published weekly as a price per unit for each drug
+  code. It is a national average and only a rough guide to what specialty pharmacies pay, or
+  clinics that buy through the 340B discount program. I priced each drug at the rate in force at
+  the end of the quarter in which it was billed.</span></span> datasets. Nationally, the gap has barely moved over eleven years,
+  but just over half of states have shifted: 27 of 51 show a sustained change in level larger
   than their own quarter-to-quarter variation explains. The median change over this period
-  for those 27 states is 6.8 percentage points. At least five of the 27 shifted for reasons
-  other than the price paid for drugs, which the <a href="#state-shifts">notes</a> list.</p>
+  for those 27 states is 6.8 percentage points.</p>
   <p class="meta">By Kevin Contino &middot; September 2026 &middot; SDUD, NADAC and MDRP data from
     <a href="https://data.medicaid.gov" target="_blank" rel="noopener">data.medicaid.gov</a>, 2015–2025.</p>
 
   <div class="stat-row">
     <div class="stat-tile">
-      <div class="label">National spread, $-weighted</div>
+      <div class="label">All drugs in 2025</div>
       <div class="value pos">+6.5%</div>
-      <div class="note">+$4.95B above acquisition cost across every state-attributed drug matched
-        to a NADAC rate ($81.0B reimbursed against $76.1B acquisition cost). The national-total
-        rows filed to no specific state are excluded; see the notes.</div>
+      <div class="note">Medicaid paid pharmacies slightly more than their drugs cost.</div>
     </div>
     <div class="stat-tile">
-      <div class="label">Top 24 drugs by reimbursement</div>
+      <div class="label">Top 24 drugs by spending</div>
       <div class="value" id="stat-national-pct">&mdash;</div>
-      <div class="note" id="stat-national-note">&mdash;</div>
+      <div class="note">Top drugs were reimbursed near or under cost.</div>
     </div>
     <div class="stat-tile">
-      <div class="label">States that shifted</div>
-      <div class="value">27 of 51</div>
-      <div class="note">show a sustained change in level across the eleven years &mdash; 16 fell,
-        11 rose, a median of 6.8 percentage points. At least five are not changes in the price paid
-        for drugs; see the <a href="#state-shifts">notes</a>. The national series moved 1.6 points
-        over the same window.</div>
-    </div>
-    <div class="stat-tile">
-      <div class="label">NDC &rarr; NADAC match rate</div>
+      <div class="label">Drugs with a known cost</div>
       <div class="value" id="stat-coverage">92.4%</div>
-      <div class="note">of reimbursed units matched to a NADAC rate. The remainder has no
-        acquisition-cost benchmark.</div>
+      <div class="note">Most of the medicine Medicaid paid for can be compared with its cost.</div>
     </div>
   </div>
 
   <h2 id="trend">State and national reimbursement trends</h2>
-  <p>Across all matched drugs, the national spread appears to decline slightly, from
-  <b id="tr-all-first">&mdash;</b> over cost in 2015 Q1 to <b id="tr-all-last">&mdash;</b> in
-  2025 Q4. NADAC&rsquo;s data coverage drops from 86% of reimbursed dollars to 75% over the same
-  period, so the basket of drugs priced within that total is somewhat diminished. Holding the
-  drug set fixed removes the apparent decline entirely: the spread increases slightly, from
-  <b id="tr-first">&mdash;</b> to <b id="tr-last">&mdash;</b>.</p>
+  <p>Medicaid paid pharmacies slightly more above cost in 2025 than in 2015 when the same drugs are
+  followed throughout. The spread is the gap between payment and cost as a percentage of cost. For
+  that fixed set of drugs it rose from <b id="tr-first">&mdash;</b> in 2015 Q1 to
+  <b id="tr-last">&mdash;</b> in 2025 Q4. The spread for all matched drugs ended slightly lower than
+  it began, at <b id="tr-all-last">&mdash;</b> against <b id="tr-all-first">&mdash;</b>. The two lines
+  differ because the second one counts a changing list of drugs. The cost survey covered 86% of
+  reimbursed dollars in 2015 and 75% in 2025.</p>
   <div class="scale" style="margin-bottom:0.4rem">
     <div class="ends"><span>Window</span><span></span><span>Overlay a state</span></div>
   </div>
@@ -347,21 +335,21 @@ layout: null
     <select id="tr-state"><option value="">&mdash; national only &mdash;</option></select>
   </div>
   <div class="mapfig"><svg id="trend-chart" viewBox="0 0 980 360" role="img"
-    aria-label="National Medicaid pharmacy spread by quarter, 2015 to 2025, fixed drug set against all matched drugs"></svg></div>
-  <p class="mapnote"><b>Quarterly spread, all states pooled.</b> The fixed set holds the drug
-  list constant across all 44 quarters. The comparator takes every drug matched to a NADAC rate
-  in each quarter, so its membership changes as it goes. A state overlay uses that state&rsquo;s
-  own fixed set, which makes its trend readable but not its level comparable to another
-  state&rsquo;s, because a small basket is mostly long-lived generics carrying the widest
-  percentage margins.</p>
+    aria-label="Line chart of drug reimbursements compared to acquisition costs by quarter from 2015 to 2025"></svg></div>
+  <p class="mapnote"><b>Drug reimbursements compared to acquisition costs.</b> The solid line
+  follows the same drugs through all 44 quarters. The dashed line counts every drug with a known
+  cost in each quarter. Pick a state to add a line for its own fixed set of drugs. That line is
+  best compared with the state&rsquo;s own past. Some states have short lists made up mostly of older
+  generics, which carry the widest percentage margins.</p>
 
   <h2>States by dollar-weighted spread (2025)</h2>
-  <p>Includes all drugs a state reimbursed in 2025, not only the 24 charted below. High-cost
-  specialty products such as GLP-1 agonists and injectable biologics carry most of the dollars
-  and are reimbursed close to acquisition cost, and sometimes under it, which pulls these totals
-  well below the median claim line in the headline. Oregon at &minus;7% turns on a handful of
-  high-volume National Drug Codes (NDCs) paid far under cost, while its typical drug code is
-  reimbursed at +26% of acquisition cost.</p>
+  <p>Nearly every state paid pharmacies more than their drugs cost in 2025. The map includes all the
+  drugs a state reimbursed and not only the 24 charted below. Each drug counts in proportion to its
+  cost. That gives the most weight to expensive products such as GLP-1 agonists and injectable
+  biologics, which are reimbursed close to cost and sometimes under it. The typical drug has a much
+  wider percentage spread. Oregon shows &minus;7% because of a single drug code. Its reports for
+  Skyrizi list 5,101 units for 421 prescriptions when other states report about one unit for each,
+  so the cost is overstated. Oregon&rsquo;s total without that code is about +7%.</p>
   <div class="scale">
     <div class="ends"><span>reimbursed below acquisition cost</span><span>at cost</span><span>reimbursed above</span></div>
     <div class="steps">
@@ -374,21 +362,18 @@ layout: null
       <span><i>+5%</i></span><span><i>+7%</i></span><span><i>+11%</i></span><span></span></div>
   </div>
   <div class="mapfig"><svg class="usmap" id="state-map" viewBox="0 0 980 620"
-    role="img" aria-label="Dollar-weighted spread by state, all drugs"></svg></div>
-  <p class="mapnote">This measure covers a state&rsquo;s entire formulary and runs from a
-  minimum of &minus;7% in Oregon to a maximum of +37% in South Dakota. The two highest totals,
-  in South Dakota and New Mexico (+21%), include a flat clinic rate that both states pay tribal
-  pharmacies whatever the drug costs. The rate was $801 in 2025.</p>
+    role="img" aria-label="Map of the dollar-weighted spread by state for all drugs"></svg></div>
+  <p class="mapnote">South Dakota (+37%) and New Mexico (+21%) have the highest totals. Both include
+  a flat clinic rate that the state pays tribal pharmacies whatever the drug costs. The rate was
+  $801 in 2025.</p>
 
   <h2>Spread by state and by drug</h2>
-  <p>This grid shows the 24 highest-reimbursement drugs nationally by state. Color runs from
-  blue where a state reimbursed below what pharmacies paid, through grey at acquisition cost, to
-  orange where it reimbursed above. Cells drawn as a small inset square carried under $500K in
-  reimbursement, and hatched cells are gaps in the data. Hover over any cell for payment and
-  comparison details.</p>
-  <p>Across all 538,969 state &times; drug-code lines the median spread is +93.5%. This runs
-  well above every dollar-weighted figure here because most lines are cheap generics carrying a
-  wide percentage margin on a few cents.</p>
+  <p>States paid close to cost for the 24 drugs that Medicaid spends the most on. About three
+  quarters of the cells in this grid are within 3% of it. Blue means the state paid less than the
+  drug cost and orange means it paid more. A small inset square marks a drug with under $500K in
+  reimbursement. Hatched cells have no data. Hover over any cell for details.</p>
+  <p>These 24 drugs are not typical. The median spread across every state and drug code is +93.5%.
+  Most codes are cheap generics where a few cents makes a wide percentage margin.</p>
   <div class="scale">
     <div class="ends"><span>reimbursed below acquisition cost</span><span>at cost</span><span>reimbursed above</span></div>
     <div class="steps">
@@ -409,8 +394,7 @@ layout: null
   </div>
 
   <h2>Geography</h2>
-  <p>Select one drug at a time or the dollar-weighted total for the top 24 by reimbursement. The
-  scale matches the one above.</p>
+  <p>This map shows one drug at a time or all 24 together. The colors match the grid above.</p>
   <div class="controls">
     <label for="drug-pick">Drug</label>
     <select class="drug-pick" id="drug-pick"></select>
@@ -428,7 +412,7 @@ layout: null
       <span><i>+1%</i></span><span><i>+3%</i></span><span><i>+8%</i></span><span></span></div>
   </div>
   <div class="mapfig"><svg class="usmap" id="drug-map" viewBox="0 0 980 620"
-    role="img" aria-label="Spread by state for the selected drug"></svg></div>
+    role="img" aria-label="Map of the spread by state for the selected drug"></svg></div>
 
 
   <button class="toggle-btn" id="table-toggle">Show full data table</button>
@@ -444,30 +428,30 @@ layout: null
   </div>
 
   <h2>Method</h2>
-  <p>SDUD annual files for 2015 through 2025 (fee-for-service plus managed care utilization
-  combined), aggregated to state &times; NDC &times; quarter, joined to the NADAC rate used at the
-  end of the quarter each line was billed in. The trends use all eleven years; the state and drug
-  comparisons use 2025 alone. Drug names are the FDA product name from the MDRP product-list file. Package-size and
-  dose-strength variants of the same brand are summed together. Spread = reimbursed dollars
-  &minus; (units &times; NADAC rate); percent spread is that gap over the acquisition-cost
-  total.</p>
+  <p>I combined the SDUD annual files for 2015 through 2025 by state, drug code and quarter. Each line
+  is priced at the NADAC rate in force at the end of its quarter. The spread is reimbursed dollars
+  minus the cost of the units at that rate, and the percent spread divides it by the cost. The
+  trends use all eleven years. The state and drug comparisons use 2025 alone. Drug names come from
+  the product list of the Medicaid Drug Rebate Program (MDRP). All package sizes and strengths of a
+  brand are added together.</p>
+  <p>The national spread of +6.5% compares $81.0B in reimbursement with $76.1B in acquisition cost
+  for 2025.</p>
   <ul class="notes">
-    <li><b>Unit basis checked, not assumed.</b> SDUD &ldquo;Units Reimbursed&rdquo; and NADAC
-      &ldquo;Pricing Unit&rdquo; are both NDC-billing-unit based (each / mL / gram) and should
-      align per NDC by construction. Where they do not, the ratio of reimbursement to
-      acquisition cost runs to absurd values. The worst case found was 2,402,312&times;. Drug
-      codes whose national median ratio falls outside 0.1&ndash;50 are excluded: 750 of 48,232
-      codes, 0.09% of dollars. A second screen catches a drug code that prices normally
-      nationally but is miscounted in one state. Where a state&rsquo;s median ratio for a code
-      sits more than tenfold from that code&rsquo;s national median, the pair is dropped: 15,111
-      state-code pairs, 1.7% of dollars. Most are IV solutions and injectables, where one state
-      reports bags and another millilitres.</li>
-    <li><b>92.4% of reimbursed units matched a NADAC rate</b> by total volume. Unmatched NDCs
-      (compounds, some brand-only products, discontinued drugs) are dropped from the analysis.</li>
-    <li><b>Half of SDUD dollars are national-total rows.</b> CMS publishes rolled-up national
-      totals coded <code>XX</code> in the same file. Because national totals include figures
-      suppressed at the state level, they are 7.7% higher than the sum of visible state totals
-      in 2025.</li>
+    <li><b>I checked that both files count units the same way.</b> SDUD and NADAC should agree for
+      every drug code because both use the billing unit (each, mL or gram). Where they disagree the
+      ratio of reimbursement to cost becomes absurd. The worst case was 2,402,312&times;. I excluded
+      drug codes whose national median ratio falls outside 0.1&ndash;50. That removed 750 of 48,232
+      codes and 0.09% of dollars. I then looked for codes that are priced normally nationwide but
+      miscounted in one state. I dropped a state&rsquo;s code when its median ratio was more than
+      tenfold away from the national median. That removed 15,111 pairs of state and code and 1.7% of
+      dollars. Most are IV solutions and injectables where one state reports bags and another
+      milliliters. An error that affects only some quarters can pass both
+      checks, as Oregon&rsquo;s Skyrizi reports did.</li>
+    <li><b>92.4% of reimbursed units matched a NADAC rate.</b> The rest have no cost to compare and
+      are left out. They include compounds, discontinued drugs and some brand-only products.</li>
+    <li><b>Half of SDUD dollars are national-total rows.</b> CMS publishes national totals coded
+      <code>XX</code> in the same file, and I left them out. In 2025 they were 7.7% higher than the
+      sum of the states because they include figures withheld at the state level.</li>
     <li id="state-shifts"><b>At least five of the 27 state shifts are not changes in the price
       paid for drugs.</b> New Mexico and South Dakota pay Indian Health Service and tribal
       pharmacies the federal rate for an outpatient visit, $801 in 2025, whatever the drug costs.
@@ -481,34 +465,28 @@ layout: null
       to managed care</a>, so the reports probably leave the fee out. In Hawaii
       and Utah the units reported per prescription changed sharply at the same time, which points
       to a change in how units are counted.</li>
-    <li><b>A negative spread is not a finding about a state&rsquo;s fee schedule on its own.</b> The
-      deepest cells here are single NDCs where reimbursement fell far under the national
-      acquisition benchmark &mdash; a 340B-acquired product, a supplemental-rebate arrangement, or
-      a data-entry artifact all produce the same shape in this file.</li>
+    <li><b>A negative spread does not show by itself that a state underpays.</b> The deepest cells
+      are cases where reimbursement fell far below the national benchmark. A 340B purchase, a
+      supplemental rebate deal or a data-entry error can each produce the same result.</li>
   </ul>
-  <p><b>Prior and parallel work.</b> 46brooklyn Research publishes a
+  <p><b>Related work.</b> 46brooklyn Research publishes a
   <a href="https://www.46brooklyn.com/medicaid-heat-map-faqs" target="_blank" rel="noopener">Medicaid
-  Heat Map</a> built from the same two files at the same grain &mdash; state Medicaid
-  reimbursement against NADAC, by drug and quarter &mdash; which they term markup rather than
-  spread. My analysis was built independently and reaches the same two observations they
-  report: that expensive generics do not deflate as fast as their acquisition cost, and that
-  states pay very differently for the same drug at the same time. The measures here that go
-  beyond a cross-section &mdash; the fixed-drug-set index, the structural-break test, and the
-  per-state pass-through coefficient &mdash; are not part of that map as published.</p>
+  Heat Map</a> built from the same two files by drug and quarter. It calls the gap a markup. I built
+  my analysis independently and reached two of the same findings. Payments for expensive generics
+  fall more slowly than their cost, and states pay very different amounts for the same drug at the
+  same time. This page adds a fixed set of drugs followed over time and a test for lasting shifts in
+  each state. Neither is part of that map as published.</p>
 
   <h2 id="gaps">Known reporting gaps</h2>
-  <p class="dek">SDUD is filed by state, and sometimes contains filing discontinuities such as
-  dollars missing against normal units or units restated against normal dollars. Uncorrected,
-  these show up as interruptions in reimbursement per unit. Where a quarter&rsquo;s reported
-  dollars are incomplete, it is excluded from the figures here. Quarters in which the apparent
-  interruption is a shift in prescribing are left as filed. These quarters are identified by
-  comparing each state&rsquo;s reimbursement per unit against the state&rsquo;s trend, then
-  testing whether individual drug codes moved with the aggregate. Of the 2025 figures on this
-  page, only Wyoming is affected.</p>
-  <p>Some managed-care reports also seem to leave out the dispensing fee: Kentucky&rsquo;s from
-  July 2021 through 2023, and Iowa&rsquo;s since at least 2018. Apart from the Kentucky quarter
-  listed below, those quarters are left as filed, so the spread shown for both states is probably
-  too low.</p>
+  <p class="dek">Some states filed incomplete data in some quarters. Dollars can be missing while
+  units look normal, or units can be restated while dollars stay the same. I excluded quarters with
+  incomplete dollars because they distort payment per unit. I kept quarters in which the change came
+  from a shift in prescribing. To tell the two apart I compared each state&rsquo;s payment per unit
+  with its own trend and then tested whether individual drug codes moved with the total. Wyoming is
+  the only state with an excluded quarter in 2025.</p>
+  <p>Some managed-care reports also seem to leave out the dispensing fee. This affects Kentucky from
+  July 2021 through 2023 and Iowa since at least 2018. I left those quarters as filed apart from the
+  one Kentucky quarter listed below. The spread shown for both states is probably too low.</p>
   <table class="data-table" id="gaps-table">
     <thead><tr><th>State</th><th>Quarters</th><th>Treatment</th></tr></thead>
     <tbody>
@@ -521,7 +499,7 @@ layout: null
       <tr><td>AK</td><td>2021 Q4, 2025 Q4</td><td>left as filed</td></tr>
       <tr><td>UT</td><td>2025 Q3, 2025 Q4</td><td>left as filed</td></tr>
       <tr><td>NE</td><td>2020 Q1</td><td>left as filed</td></tr>
-      <tr><td>HI</td><td>2015 Q1, 2015 Q2, 2015 Q3, 2015 Q4, 2016 Q1, 2016 Q2, 2016 Q3, 2016 Q4</td><td>excluded &mdash; no reference</td></tr>
+      <tr><td>HI</td><td>2015 Q1, 2015 Q2, 2015 Q3, 2015 Q4, 2016 Q1, 2016 Q2, 2016 Q3, 2016 Q4</td><td>excluded (no reference)</td></tr>
     </tbody>
   </table>
   <p class="src">Source: Medicaid.gov SDUD, NADAC, and MDRP Drug Products files, downloaded
@@ -605,8 +583,6 @@ layout: null
   const natEl = document.getElementById('stat-national-pct');
   natEl.textContent = fmtPct(subsetPct);
   natEl.className = 'value' + (subsetPct >= 0 ? ' pos' : '');
-  document.getElementById('stat-national-note').textContent =
-    fmtUsdCompact(totalReimb - totalAcq) + ' relative to acquisition cost across just these 24 highest-reimbursement drugs, which are reimbursed near or under cost.';
 
   // ---- shared tooltip -----------------------------------------------------
   // Viewport coordinates throughout: the tooltip is position:fixed and reads
@@ -705,17 +681,17 @@ layout: null
         td.style.backgroundColor = RAMP[binOf(c.spread_pct, CELL_BREAKS)];
         if (c.reimbursed < 500000) td.classList.add('low-volume');
         const med = drugMedian.get(c.drug);
-        bindTip(td, `<b>${c.drug} — ${c.state}</b>` + indLine(c.drug) +
+        bindTip(td, `<b>${c.drug} in ${c.state}</b>` + indLine(c.drug) +
           row('Reimbursed', fmtUsd(c.reimbursed)) +
           row('Acquisition cost', fmtUsd(c.acquisition)) +
           row('Reimbursed / unit', '$' + c.reimbursed_per_unit.toFixed(2)) +
-          row('NADAC / unit', '$' + c.nadac_per_unit.toFixed(2)) +
+          row('Acquisition cost / unit', '$' + c.nadac_per_unit.toFixed(2)) +
           row('Spread', fmtPct(c.spread_pct)) +
-          row(`${c.drug} median, all states`, fmtPct(med)) +
+          row(`${c.drug} median of all states`, fmtPct(med)) +
           row('This state vs that median', fmtPct(c.spread_pct - med).replace('%', ' pts')));
       } else {
         td.classList.add('no-data');
-        bindTip(td, `<b>${drug} — ${st}</b><br><span style="color:var(--ink-2)">No matched reimbursement for this drug in this state in 2025.</span>`);
+        bindTip(td, `<b>${drug} in ${st}</b><br><span style="color:var(--ink-2)">No matched reimbursement for this drug in this state in 2025.</span>`);
       }
       tr.appendChild(td);
     }
@@ -804,7 +780,7 @@ layout: null
   const readout = document.getElementById('drug-readout');
   const drugMap = document.getElementById('drug-map');
 
-  pick.innerHTML = `<option value="${ALL}">All 24 drugs, dollar-weighted</option>` +
+  pick.innerHTML = `<option value="${ALL}">All 24 drugs combined</option>` +
     heat.drug_order.map(d => `<option value="${d}">${d}</option>`).join('');
 
   // Summing dollars, then dividing, is the same weighting the state ranking
@@ -825,10 +801,10 @@ layout: null
   function drawDrugMap(choice) {
     if (choice === ALL) {
       renderMap(drugMap, summary.out, CELL_BREAKS, (ab, v) =>
-        `<b>${ab} — all 24 drugs</b><br>` +
+        `<b>${ab}: all 24 drugs</b><br>` +
         row('Reimbursed', fmtUsdCompact(summary.r.get(ab))) +
         row('Acquisition cost', fmtUsdCompact(summary.a.get(ab))) +
-        row('Spread, $-weighted', fmtPct(v)) +
+        row('Dollar-weighted spread', fmtPct(v)) +
         row('Above cost by', fmtUsdCompact(summary.r.get(ab) - summary.a.get(ab))));
       readout.innerHTML = `<b>${fmtPct(subsetPct)}</b> nationally · ${fmtUsdCompact(totalReimb)} reimbursed against ${fmtUsdCompact(totalAcq)} in acquisition cost`;
     } else {
@@ -837,11 +813,11 @@ layout: null
       const med = drugMedian.get(choice);
       renderMap(drugMap, vals, CELL_BREAKS, (ab, v) => {
         const c = cellMap.get(choice + '|' + ab);
-        return `<b>${choice} — ${ab}</b>` + indLine(choice) +
+        return `<b>${choice} in ${ab}</b>` + indLine(choice) +
           row('Reimbursed', fmtUsd(c.reimbursed)) +
           row('Acquisition cost', fmtUsd(c.acquisition)) +
           row('Reimbursed / unit', '$' + c.reimbursed_per_unit.toFixed(2)) +
-          row('NADAC / unit', '$' + c.nadac_per_unit.toFixed(2)) +
+          row('Acquisition cost / unit', '$' + c.nadac_per_unit.toFixed(2)) +
           row('Spread', fmtPct(v)) +
           row('vs national median', fmtPct(v - med).replace('%', ' pts'));
       });
@@ -973,7 +949,7 @@ layout: null
         row('&nbsp;&nbsp;reimbursed', fmtUsdCompact(d.reimb)) +
         row('&nbsp;&nbsp;acquisition cost', fmtUsdCompact(d.acq)) +
         row('All matched drugs', fmtPct(d.all)) +
-        (sd ? row(trSel.value + ', fixed set', fmtPct(sd.v)) +
+        (sd ? row(trSel.value + ' fixed set', fmtPct(sd.v)) +
               row('&nbsp;&nbsp;reimbursed', fmtUsdCompact(sd.r)) +
               row('&nbsp;&nbsp;acquisition cost', fmtUsdCompact(sd.a)) : '');
       positionTooltip(ev);
@@ -995,7 +971,7 @@ layout: null
           svg.appendChild(svgEl('line', {x1: bx, x2: bx, y1: M.t, y2: M.t + ih,
             stroke: 'var(--ember)', 'stroke-width': 1, 'stroke-dasharray': '2 3', opacity: 0.8}));
           const lab = svgEl('text', {x: bx + 4, y: M.t + 12, fill: 'var(--ember)', 'font-size': 10});
-          lab.textContent = 'break ' + b.at; svg.appendChild(lab);
+          lab.textContent = 'shift ' + b.at; svg.appendChild(lab);
         }
       }
     }
@@ -1016,12 +992,12 @@ layout: null
     STATE_BREAKS,
     (ab, v) => {
       const s = stateByAb.get(ab);
-      return `<b>${ab} — all drugs, 2025</b><br>` +
+      return `<b>${ab}: all drugs in 2025</b><br>` +
         row('Reimbursed', fmtUsdCompact(s.total_reimbursed)) +
         row('Acquisition cost', fmtUsdCompact(s.total_acq)) +
-        row('Spread, $-weighted', fmtPct(v)) +
-        row('Median claim line', fmtPct(s.median_row_spread_pct)) +
-        row('State × drug lines', s.n_drug_rows.toLocaleString());
+        row('Dollar-weighted spread', fmtPct(v)) +
+        row('Median drug', fmtPct(s.median_row_spread_pct)) +
+        row('Drugs', s.n_drug_rows.toLocaleString());
     }
   );
 
@@ -1029,7 +1005,7 @@ layout: null
   // The map answers "where"; the ranked table answers "in what order", which a
   // map cannot.
   const stEl = document.getElementById('state-table');
-  stEl.innerHTML = '<thead><tr><th>State</th><th>Reimbursed</th><th>Acquisition cost</th><th>Spread, $-weighted</th><th>Median claim line</th><th>Lines</th></tr></thead>';
+  stEl.innerHTML = '<thead><tr><th>State</th><th>Reimbursed</th><th>Acquisition cost</th><th>Dollar-weighted spread</th><th>Median drug</th><th>Drugs</th></tr></thead>';
   const stBody = document.createElement('tbody');
   for (const s of [...states].sort((a, b) => b.weighted_spread_pct - a.weighted_spread_pct)) {
     const tr = document.createElement('tr');
@@ -1041,7 +1017,7 @@ layout: null
   stEl.appendChild(stBody);
 
   const dt = document.getElementById('data-table');
-  dt.innerHTML = `<thead><tr><th>Drug</th><th>State</th><th>Units</th><th>Reimbursed</th><th>Acquisition cost</th><th>Reimb./unit</th><th>NADAC/unit</th><th>Spread</th></tr></thead>`;
+  dt.innerHTML = `<thead><tr><th>Drug</th><th>State</th><th>Units</th><th>Reimbursed</th><th>Acquisition cost</th><th>Reimb./unit</th><th>Cost/unit</th><th>Spread</th></tr></thead>`;
   const tbody = document.createElement('tbody');
   for (const c of [...heat.cells].sort((a, b) => b.reimbursed - a.reimbursed)) {
     const tr = document.createElement('tr');
