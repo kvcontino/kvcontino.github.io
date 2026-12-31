@@ -1,0 +1,169 @@
+---
+layout: default
+title: "Starter-Home Affordability for Young Workers"
+description: "The share of full-time workers aged 25 to 29 who could buy a starter home within five years, by state, metro and county, and how it has changed since 2000."
+image:
+  path: /assets/og/homeownership-reach.png
+  width: 2400
+  height: 1260
+  alt: "Starter-Home Affordability for Young Workers — The share of full-time workers aged 25 to 29 who could buy a starter home within five years, by state, metro and county."
+---
+
+<!-- Hand-written. The figures and the eleven report pages come from src/43_site_pages.py in the project
+     homeownership_reach, which also checks every number in this text against the model's output. -->
+
+<p class="dek">The share of young full-time workers who could buy a starter home fell from 51% in 2000 to 39% in 2020–24.
+Higher starter-home costs account for nearly all of the fall.</p>
+
+<p class="dek">For each full-time worker aged 25 to 29, I tested whether the household could save enough to buy within five years
+and then pay the monthly cost of owning. For the price of a starter home, I used the 40th percentile of the two- and three-bedroom
+homes people bought recently, a little below the middle.</p>
+
+<p class="meta">By Kevin Contino &middot; December 2026 &middot; Built from Census Bureau survey records. The
+<a href="#reports">eleven reports</a> carry the detail.</p>
+
+<h2>The monthly cost of owning keeps most young workers from buying</h2>
+
+<p>Owning a starter home costs more each month than renting, so a household that can carry one could usually have saved for it
+while paying rent. No household passes the test of owning and then fails the test of saving. Besides the 39% who pass
+both, 9% of workers could save enough but could not pay the monthly cost afterwards, and 52% could do neither.</p>
+
+<p>A partner’s pay helps more than any change in the loan. Among workers who live with a spouse or partner, 62% could buy. Among
+those who do not, 19% could. Paying 10% down instead of 5% raises the national share by 1.6 points.</p>
+
+<h2>Shares are highest in the Midwest and lowest in the Pacific states</h2>
+
+<p>The share is 57% in Iowa and 11% in Hawaii. By Census division it runs from 25% in the Pacific states to 52% in the West North
+Central states, the seven from the Dakotas to Missouri.</p>
+
+<figure>
+  {% include homeownership-reach/states.svg %}
+  <figcaption><strong>Figure 1. The share who could buy is highest in Iowa and lowest in Hawaii.</strong> Each state’s young
+  full-time workers are tested against that state’s starter home, 2020–24. The <a href="states.html">state report</a> lists every
+  state with its margin of error.</figcaption>
+</figure>
+
+<p>Home prices explain the differences between places better than pay does. Young full-time workers earn about the same in
+Pittsburgh and Los Angeles, but a starter home costs 3.9 times as much in Los Angeles. The share who could buy is 53% in Pittsburgh
+and 13% in Los Angeles.</p>
+
+<p>The share is 44% in rural areas and 34% in urban ones. The median small county is 5 points above or below the rest of its
+state.</p>
+
+<h2>The share has fallen since 2000 because starter homes cost more</h2>
+
+<p>In the median state a starter home cost $182,000 in 2000 and $299,000 in 2020–24, both in 2024 dollars. Higher starter-home
+costs took 12.1 points off the share.</p>
+
+<figure>
+  {% include homeownership-reach/trend.svg %}
+  <figcaption><strong>Figure 2. The share fell in every period.</strong> Workers aged 25 to 29 in the 2000 census and in three
+  sets of American Community Survey years, each with its own prices, pay, mortgage rate and tax law. The gray line gives each
+  worker’s own pay alone.</figcaption>
+</figure>
+
+<p>Fewer young workers now have a partner to buy with. In 2000, 57% lived with a spouse or partner. In 2020–24, 46% did. That
+change took another 4.8 points off the share. Lower mortgage rates, tax cuts and higher pay together gave back 5.0 points.</p>
+
+<figure>
+  {% include homeownership-reach/causes.svg %}
+  <figcaption><strong>Figure 3. Starter-home costs account for nearly all of the change since 2000.</strong> Each bar is one
+  cause’s part of the change, in percentage points. Starter-home costs are the price, property tax, insurance and upkeep of the
+  home.</figcaption>
+</figure>
+
+<p>The share rose to 40% at the prices, pay and mortgage rates of January to October 2026. In 30 of 51 states, lower-priced homes
+had gained less value since 2024 than consumer prices had. By December the 30-year mortgage rate had reached 7.23%, and only 0.1
+points of the gain were left.</p>
+
+<h2>Later ownership is close to the model’s figure</h2>
+
+<p>In 2015–19 the model said 44% of full-time workers aged 25 to 29 could buy within five years. In 2020–24, when that group was 30
+to 34, 43% of its full-time workers owned a home. The match does not show that the model is right about each person. Some who could
+buy chose not to, and some who could not had help from family.</p>
+
+<h2 id="reports">The eleven reports</h2>
+
+<ol>
+  <li><a href="states.html">The monthly cost of owning keeps most young workers from buying a starter home</a>
+  <span class="postnote">The 50 states and DC, with the income needed in each.</span></li>
+  <li><a href="metros-and-counties.html">Young workers in Pittsburgh are 4 times as likely as those in Los Angeles to afford a starter home</a>
+  <span class="postnote">Metros, counties and survey areas of 100,000 to 200,000 people.</span></li>
+  <li><a href="loan-terms.html">Young workers with a partner are 3.2 times as likely as single ones to afford a starter home</a>
+  <span class="postnote">Results by household type, down payment and lender’s limit.</span></li>
+  <li><a href="change-since-2000.html">The share of young workers who could buy a starter home fell from 51% in 2000 to 39% in 2020–24</a>
+  <span class="postnote">Four periods and six causes of the change, by state.</span></li>
+  <li><a href="regions-and-groups.html">Young workers in the West North Central states are 2.1 times as likely as those in the Pacific states to afford a starter home</a>
+  <span class="postnote">Census divisions, urban and rural places, education, race and sex.</span></li>
+  <li><a href="actual-ownership.html">Young workers went on to own homes at about the rate the model said they could</a>
+  <span class="postnote">The model compared with ownership and mortgage records.</span></li>
+  <li><a href="2026-update.html">Slightly more young workers could buy a starter home in 2026 than in 2020–24</a>
+  <span class="postnote">The 2020–24 results carried forward to October 2026.</span></li>
+  <li><a href="neighborhoods.html">At least a third of young workers could buy the typical home in most of Pittsburgh but almost nowhere in Los Angeles</a>
+  <span class="postnote">Neighborhood maps of Pittsburgh, Chicago, Tampa, Boston and Los Angeles.</span></li>
+  <li><a href="home-condition.html">Starter homes have serious problems about as often as more expensive homes</a>
+  <span class="postnote">The condition of recently bought homes by price.</span></li>
+  <li><a href="small-counties.html">34% of small counties differ from the rest of their state by more than the margin of error</a>
+  <span class="postnote">Estimates for 2,664 counties too small for the survey to measure directly.</span></li>
+  <li><a href="tax-law.html">Tax cuts since 2000 offset about 12% of the decline in who could buy a starter home</a>
+  <span class="postnote">Federal and state income tax law in each period.</span></li>
+</ol>
+
+<h2>Method</h2>
+
+<p>The model tests the households of 520,706 workers aged 25 to 29 who worked full-time all year, from the Census Bureau’s 2020–2024
+American Community Survey. I include a spouse’s or
+partner’s earnings. Starter-home prices come from 281,085 recent purchases in the same
+survey.</p>
+
+<p>Homes at the starter price are in about the same condition as more expensive ones. In the 2023 American Housing Survey, 8% of homes
+at the starter price had a serious problem, such as a hole in the roof or a crumbling foundation.</p>
+
+<p>A household passes the test of owning if the payment is at most 50% of gross pay and money is left after taxes, the payment,
+maintenance, utilities and modest living costs. It passes the test of saving if five years of saving would cover a 5% down payment,
+3% closing costs, three months of costs and a repair reserve. The loan is a 30-year mortgage at 6.72%, the average rate in 2024.</p>
+
+<p>Taxes are federal, state and local. They include the federal deduction for mortgage interest and property tax. The national share
+has a 90% margin of about 0.3 points. Margins are wider for states and wider still for counties.</p>
+
+<h2>Limitations</h2>
+
+<p>The national share depends on the living-cost budget, which comes from what people aged 25 to 34 who live alone report spending.
+At half that budget, 53% could buy. At 120% of it, 33% could. The ranking of states hardly changes.</p>
+
+<p>Households start with no savings, no debts and good credit, and they get no help from family.</p>
+
+<p>Maintenance is what owners report spending, which can be less than their homes need. Under the other maintenance costs I
+tried, the national share runs from 36% to 40%.</p>
+
+<p>State figures use one starter-home price for the whole state. When each worker is tested against homes in their own labor market,
+the national share is 37% instead of 39%.</p>
+
+<p>Some sharp changes at state lines come from the method. The survey has too few young workers in most small counties, so a county
+outside any metro is tested against all the nonmetro workers in its state. Small counties on the Dakota side of the Montana line
+average 27 points higher than their Montana neighbors. Tested against the same workers, the two sides differ by 3 to 4 points.</p>
+
+<h2>Data</h2>
+
+<ul>
+  <li><a href="data/areas.csv">areas.csv</a>: the share, its margin, the starter-home price and the income needed in every metro, large county and survey area.</li>
+  <li><a href="data/states-by-period.csv">states-by-period.csv</a>: the same model for each state in four periods.</li>
+  <li><a href="data/causes-of-change.csv">causes-of-change.csv</a>: the six causes of the change to 2020–24, by state.</li>
+</ul>
+
+<h2>Sources</h2>
+
+<ul class="sources">
+  <li>Steven Ruggles, Sarah Flood, Matthew Sobek, Daniel Backman, Grace Cooper, Julia A. Rivera Drew, Stephanie Richards, Renae Rodgers, Jonathan Schroeder, and Kari C.W. Williams. <a class="external" href="https://doi.org/10.18128/D010.V16.0">IPUMS USA: Version 16.0</a> [dataset]. Minneapolis, MN: IPUMS, 2025. Individual records of the 2000 census and the American Community Survey.</li>
+  <li><a class="external" href="https://www.census.gov/programs-surveys/acs">Census Bureau, American Community Survey tables</a>: home values, rents and property taxes by county and tract.</li>
+  <li><a class="external" href="https://www.census.gov/programs-surveys/ahs.html">Census Bureau and HUD, 2023 American Housing Survey</a>: maintenance spending and housing condition.</li>
+  <li><a class="external" href="https://www.bls.gov/cex/">Bureau of Labor Statistics, Consumer Expenditure Surveys</a>: living costs and utilities.</li>
+  <li><a class="external" href="https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area">Bureau of Economic Analysis, Regional Price Parities</a>: differences in prices between places.</li>
+  <li><a class="external" href="https://www.fhfa.gov/data/hpi">Federal Housing Finance Agency, House Price Index</a>: home prices brought to 2024.</li>
+  <li><a class="external" href="https://www.freddiemac.com/pmms">Freddie Mac, Primary Mortgage Market Survey</a>: mortgage rates.</li>
+  <li><a class="external" href="https://policyengine.org/us">PolicyEngine US</a> and <a class="external" href="https://taxsim.nber.org/">NBER TAXSIM 35</a>: income and payroll taxes in each period.</li>
+  <li><a class="external" href="https://taxfoundation.org/">Tax Foundation</a>: local income tax collections.</li>
+  <li><a class="external" href="https://ffiec.cfpb.gov/data-browser/">Consumer Financial Protection Bureau, Home Mortgage Disclosure Act data</a>: purchase loans by age of borrower.</li>
+  <li><a class="external" href="https://www.zillow.com/research/data/">Zillow Home Value Index</a>: starter-home prices in 2026. Data provided by Zillow Group.</li>
+  <li><a class="external" href="https://lehd.ces.census.gov/data/">Census Bureau, Quarterly Workforce Indicators</a>: young workers’ pay after 2024.</li>
+</ul>

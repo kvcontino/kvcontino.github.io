@@ -1,0 +1,22 @@
+<svg viewBox="0 0 440 280" role="img" aria-label="Two lines from 2000 to 2020–24. Counting a partner's pay, the share falls from 51% to 39%. On own pay alone it falls from 33% to 23%." font-family="inherit" style="max-width:600px;word-spacing:normal;font-variant-numeric:lining-nums">
+<line x1="44" x2="434" y1="246.0" y2="246.0" stroke="var(--ink-faint)" stroke-width="1"/><text x="36" y="251.0" text-anchor="end" font-size="14" fill="var(--ink-2)">0%</text>
+<line x1="44" x2="434" y1="170.7" y2="170.7" stroke="var(--ink-faint)" stroke-width="0.6"/><text x="36" y="175.7" text-anchor="end" font-size="14" fill="var(--ink-2)">20%</text>
+<line x1="44" x2="434" y1="95.3" y2="95.3" stroke="var(--ink-faint)" stroke-width="0.6"/><text x="36" y="100.3" text-anchor="end" font-size="14" fill="var(--ink-2)">40%</text>
+<line x1="44" x2="434" y1="20.0" y2="20.0" stroke="var(--ink-faint)" stroke-width="0.6"/><text x="36" y="25.0" text-anchor="end" font-size="14" fill="var(--ink-2)">60%</text>
+<text x="58.0" y="270" text-anchor="middle" font-size="14" fill="var(--ink-2)">2000</text>
+<text x="169.4" y="270" text-anchor="middle" font-size="14" fill="var(--ink-2)">2005–09</text>
+<text x="328.5" y="270" text-anchor="middle" font-size="14" fill="var(--ink-2)">2015–19</text>
+<text x="408.0" y="270" text-anchor="middle" font-size="14" fill="var(--ink-2)">2020–24</text>
+<polyline fill="none" stroke="#e58a4e" stroke-width="2.5" points="58.0,53.0 169.4,66.7 328.5,81.3 408.0,100.2"/>
+<circle cx="58.0" cy="53.0" r="4.5" fill="#e58a4e" stroke="#000" stroke-width="1.5"/><text x="58.0" y="42.0" text-anchor="middle" font-size="15" fill="var(--ink)">51%</text>
+<circle cx="169.4" cy="66.7" r="4.5" fill="#e58a4e" stroke="#000" stroke-width="1.5"/><text x="169.4" y="55.7" text-anchor="middle" font-size="15" fill="var(--ink)">48%</text>
+<circle cx="328.5" cy="81.3" r="4.5" fill="#e58a4e" stroke="#000" stroke-width="1.5"/><text x="328.5" y="70.3" text-anchor="middle" font-size="15" fill="var(--ink)">44%</text>
+<circle cx="408.0" cy="100.2" r="4.5" fill="#e58a4e" stroke="#000" stroke-width="1.5"/><text x="408.0" y="89.2" text-anchor="middle" font-size="15" fill="var(--ink)">39%</text>
+<text x="248.9" y="94.0" text-anchor="middle" font-size="15" stroke="#000" stroke-width="5" paint-order="stroke" fill="#e58a4e">With a partner’s pay</text>
+<polyline fill="none" stroke="#7d7d7d" stroke-width="2.5" points="58.0,122.4 169.4,122.4 328.5,132.4 408.0,158.3"/>
+<circle cx="58.0" cy="122.4" r="4.5" fill="#7d7d7d" stroke="#000" stroke-width="1.5"/><text x="58.0" y="111.4" text-anchor="middle" font-size="15" fill="var(--ink)">33%</text>
+<circle cx="169.4" cy="122.4" r="4.5" fill="#7d7d7d" stroke="#000" stroke-width="1.5"/><text x="169.4" y="111.4" text-anchor="middle" font-size="15" fill="var(--ink)">33%</text>
+<circle cx="328.5" cy="132.4" r="4.5" fill="#7d7d7d" stroke="#000" stroke-width="1.5"/><text x="328.5" y="121.4" text-anchor="middle" font-size="15" fill="var(--ink)">30%</text>
+<circle cx="408.0" cy="158.3" r="4.5" fill="#7d7d7d" stroke="#000" stroke-width="1.5"/><text x="408.0" y="147.3" text-anchor="middle" font-size="15" fill="var(--ink)">23%</text>
+<text x="248.9" y="149.4" text-anchor="middle" font-size="15" stroke="#000" stroke-width="5" paint-order="stroke" fill="#a0a0a0">Own pay alone</text>
+</svg>

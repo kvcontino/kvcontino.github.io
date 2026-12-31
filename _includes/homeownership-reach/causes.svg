@@ -1,0 +1,11 @@
+<svg viewBox="0 0 440 246" role="img" aria-label="Bars of six causes of the change since 2000, in percentage points: starter-home costs −12.1, fewer partners −4.8, rent while saving −0.6, pay +0.9, tax law +1.7, mortgage rate +2.4; total −12.5." font-family="inherit" style="max-width:600px;word-spacing:normal;font-variant-numeric:lining-nums">
+<line x1="350.2" x2="350.2" y1="8" y2="232" stroke="var(--ink-2)" stroke-width="1"/>
+<line x1="0" x2="440" y1="204" y2="204" stroke="var(--ink-faint)" stroke-width="1"/>
+<text x="136" y="29" text-anchor="end" font-size="15" fill="var(--ink)">Starter-home costs</text><rect x="185.7" y="14" width="164.5" height="20" fill="#e58a4e"/><text x="179.7" y="29" text-anchor="end" font-size="15" fill="var(--ink)">−12.1</text>
+<text x="136" y="61" text-anchor="end" font-size="15" fill="var(--ink)">Fewer partners</text><rect x="285.2" y="46" width="65.0" height="20" fill="#7d7d7d"/><text x="279.2" y="61" text-anchor="end" font-size="15" fill="var(--ink)">−4.8</text>
+<text x="136" y="93" text-anchor="end" font-size="15" fill="var(--ink)">Rent while saving</text><rect x="342.2" y="78" width="8.0" height="20" fill="#7d7d7d"/><text x="336.2" y="93" text-anchor="end" font-size="15" fill="var(--ink)">−0.6</text>
+<text x="136" y="125" text-anchor="end" font-size="15" fill="var(--ink)">Pay</text><rect x="350.2" y="110" width="12.1" height="20" fill="#7d7d7d"/><text x="368.3" y="125" text-anchor="start" font-size="15" fill="var(--ink)">+0.9</text>
+<text x="136" y="157" text-anchor="end" font-size="15" fill="var(--ink)">Tax law</text><rect x="350.2" y="142" width="22.9" height="20" fill="#7d7d7d"/><text x="379.1" y="157" text-anchor="start" font-size="15" fill="var(--ink)">+1.7</text>
+<text x="136" y="189" text-anchor="end" font-size="15" fill="var(--ink)">Mortgage rate</text><rect x="350.2" y="174" width="32.5" height="20" fill="#7d7d7d"/><text x="388.7" y="189" text-anchor="start" font-size="15" fill="var(--ink)">+2.4</text>
+<text x="136" y="229" text-anchor="end" font-size="15" fill="var(--ink)">Total change</text><rect x="180.2" y="214" width="170.0" height="20" fill="var(--ink)"/><text x="174.2" y="229" text-anchor="end" font-size="15" fill="var(--ink)">−12.5</text>
+</svg>

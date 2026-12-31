@@ -17,6 +17,14 @@
 # updated" line uses the newest of the two. The feed ignores it, so setting it
 # does not re-announce an old project to subscribers.
 
+- title: Starter-Home Affordability for Young Workers
+  url: /_resources/homeownership-reach/
+  date: 2026-12-31
+  mark: choropleth
+  blurb: >-
+    The share of full-time workers aged 25 to 29 who could buy a starter home
+    within five years, by state, metro and county.
+
 - title: Medicaid Drug Payment Spread
   url: /_resources/sdud-nadac/
   date: 2026-09-08
