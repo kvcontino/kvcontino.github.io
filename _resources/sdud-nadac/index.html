@@ -293,7 +293,8 @@ layout: null
   code is priced at the rate in force at the end of the quarter it was billed in.</span></span> datasets. Nationally, the gap has barely moved over eleven years,
   but just over half the states have shifted: 27 of 51 show a sustained change in level larger
   than their own quarter-to-quarter variation explains. The median change over this period
-  for those 27 states is 6.8 percentage points.</p>
+  for those 27 states is 6.8 percentage points. At least five of the 27 shifted for reasons
+  other than the price paid for drugs, which the <a href="#state-shifts">notes</a> list.</p>
   <p class="meta">By Kevin Contino &middot; September 2026 &middot; SDUD, NADAC and MDRP data from
     <a href="https://data.medicaid.gov" target="_blank" rel="noopener">data.medicaid.gov</a>, 2015–2025.</p>
 
@@ -314,8 +315,9 @@ layout: null
       <div class="label">States that shifted</div>
       <div class="value">27 of 51</div>
       <div class="note">show a sustained change in level across the eleven years &mdash; 16 fell,
-        11 rose, a median of 6.8 percentage points. The national series moved 1.6 points over the
-        same window.</div>
+        11 rose, a median of 6.8 percentage points. At least five are not changes in the price paid
+        for drugs; see the <a href="#state-shifts">notes</a>. The national series moved 1.6 points
+        over the same window.</div>
     </div>
     <div class="stat-tile">
       <div class="label">NDC &rarr; NADAC match rate</div>
@@ -374,7 +376,9 @@ layout: null
   <div class="mapfig"><svg class="usmap" id="state-map" viewBox="0 0 980 620"
     role="img" aria-label="Dollar-weighted spread by state, all drugs"></svg></div>
   <p class="mapnote">This measure covers a state&rsquo;s entire formulary and runs from a
-  minimum of &minus;7% in Oregon to a maximum of +37% in South Dakota.</p>
+  minimum of &minus;7% in Oregon to a maximum of +37% in South Dakota. The two highest totals,
+  in South Dakota and New Mexico (+21%), include a flat clinic rate that both states pay tribal
+  pharmacies whatever the drug costs. The rate was $801 in 2025.</p>
 
   <h2>Spread by state and by drug</h2>
   <p>This grid shows the 24 highest-reimbursement drugs nationally by state. Color runs from
@@ -464,6 +468,19 @@ layout: null
       totals coded <code>XX</code> in the same file. Because national totals include figures
       suppressed at the state level, they are 7.7% higher than the sum of visible state totals
       in 2025.</li>
+    <li id="state-shifts"><b>At least five of the 27 state shifts are not changes in the price
+      paid for drugs.</b> New Mexico and South Dakota pay Indian Health Service and tribal
+      pharmacies the federal rate for an outpatient visit, $801 in 2025, whatever the drug costs.
+      New Mexico has paid it <a href="https://www.hsd.state.nm.us/wp-content/uploads/LOD-70-2-I.H.S.-Tribal-638-Outpatient-Pharmacy-Annual-Reimbursement-Rate-Changes.pdf" target="_blank" rel="noopener">for
+      every prescription since March 2021</a>, and South Dakota pays it
+      <a href="https://dss.sd.gov/docs/medicaid/providers/billingmanuals/Professional/IHS_and_Tribal_638_Facilities.pdf" target="_blank" rel="noopener">once
+      a day per patient</a>. The rate explains most of New Mexico&rsquo;s rise and a large part of
+      South Dakota&rsquo;s. Iowa moved most prescriptions to managed care in 2016. Its managed-care
+      reports show almost no payment above drug cost, although its dispensing fee
+      <a href="https://nacds.org/ceo/2024/1010/IA-INFO-LETTER-NO-2630-MC-FFS-2024_Pharmacy_Dispensing_Fee_Increase.pdf" target="_blank" rel="noopener">applies
+      to managed care</a>, so the reports probably leave the fee out. In Hawaii
+      and Utah the units reported per prescription changed sharply at the same time, which points
+      to a change in how units are counted.</li>
     <li><b>A negative spread is not a finding about a state&rsquo;s fee schedule on its own.</b> The
       deepest cells here are single NDCs where reimbursement fell far under the national
       acquisition benchmark &mdash; a 340B-acquired product, a supplemental-rebate arrangement, or
@@ -488,6 +505,10 @@ layout: null
   comparing each state&rsquo;s reimbursement per unit against the state&rsquo;s trend, then
   testing whether individual drug codes moved with the aggregate. Of the 2025 figures on this
   page, only Wyoming is affected.</p>
+  <p>Some managed-care reports also seem to leave out the dispensing fee: Kentucky&rsquo;s from
+  July 2021 through 2023, and Iowa&rsquo;s since at least 2018. Apart from the Kentucky quarter
+  listed below, those quarters are left as filed, so the spread shown for both states is probably
+  too low.</p>
   <table class="data-table" id="gaps-table">
     <thead><tr><th>State</th><th>Quarters</th><th>Treatment</th></tr></thead>
     <tbody>
