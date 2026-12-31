@@ -271,9 +271,11 @@ a:hover, a:focus {
 
 /* --- Title cards ---------------------------------------------------------- */
 
-/* h1 is the marquee — the title of the work, in red, like "BLADE RUNNER". */
+/* h1 is the marquee — the title of the work, in red, like "BLADE RUNNER".
+   Sized for a full-sentence title: three lines, where 2.4em ran to five. Floor
+   is 24px, below which --bleed fails contrast; the phone rule sits just above. */
 h1 {
-  font-size: 2.4em;
+  font-size: 1.55em;
   line-height: 1.15;
   margin: 0 0 0.8em 0;
   text-transform: uppercase;
@@ -287,7 +289,7 @@ h1 {
    small capitals, so the two ranks differ by case as well as size and the
    page never shows three sizes of the same shouting. */
 h2 {
-  font-size: 1.5em;
+  font-size: 1.25em;
   line-height: 1.25;
   margin: 2em 0 0.6em 0;
   text-transform: uppercase;
@@ -1302,8 +1304,8 @@ h3 + .cvfig { margin-top: 1.2em; }
     padding-top: 4%;
   }
 
-  h1 { font-size: 1.9em; }
-  h2 { font-size: 1.35em; }
+  h1 { font-size: 1.45em; }
+  h2 { font-size: 1.2em; }
   h3 { font-size: 1.1em; }
 
   .marks { gap: 1.4em; }

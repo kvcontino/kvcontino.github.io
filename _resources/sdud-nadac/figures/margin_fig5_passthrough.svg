@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-31T08:31:36.206927</dc:date>
+    <dc:date>2026-12-31T09:23:47.450885</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ z
    <g id="line2d_1">
     <path d="M 42.66 115.868571 
 L 455.04 115.868571 
-" clip-path="url(#p2e6904286b)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #5c5048; stroke-width: 0.8"/>
+" clip-path="url(#p49860c2314)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #5c5048; stroke-width: 0.8"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
@@ -1131,7 +1131,7 @@ z
      <g id="line2d_11">
       <path d="M 42.66 289.44 
 L 455.04 289.44 
-" clip-path="url(#p2e6904286b)" style="fill: none; stroke: #3a322c; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p49860c2314)" style="fill: none; stroke: #3a322c; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_12"/>
      <g id="text_11">
@@ -1168,7 +1168,7 @@ z
      <g id="line2d_13">
       <path d="M 42.66 246.047143 
 L 455.04 246.047143 
-" clip-path="url(#p2e6904286b)" style="fill: none; stroke: #3a322c; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p49860c2314)" style="fill: none; stroke: #3a322c; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_14"/>
      <g id="text_12">
@@ -1185,7 +1185,7 @@ L 455.04 246.047143
      <g id="line2d_15">
       <path d="M 42.66 202.654286 
 L 455.04 202.654286 
-" clip-path="url(#p2e6904286b)" style="fill: none; stroke: #3a322c; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p49860c2314)" style="fill: none; stroke: #3a322c; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_16"/>
      <g id="text_13">
@@ -1202,7 +1202,7 @@ L 455.04 202.654286
      <g id="line2d_17">
       <path d="M 42.66 159.261429 
 L 455.04 159.261429 
-" clip-path="url(#p2e6904286b)" style="fill: none; stroke: #3a322c; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p49860c2314)" style="fill: none; stroke: #3a322c; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_18"/>
      <g id="text_14">
@@ -1219,7 +1219,7 @@ L 455.04 159.261429
      <g id="line2d_19">
       <path d="M 42.66 115.868571 
 L 455.04 115.868571 
-" clip-path="url(#p2e6904286b)" style="fill: none; stroke: #3a322c; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p49860c2314)" style="fill: none; stroke: #3a322c; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_20"/>
      <g id="text_15">
@@ -1243,9 +1243,9 @@ L 301.018554 123.44601
 L 350.702892 120.955737 
 L 400.387229 122.312028 
 L 450.071566 126.253742 
-" clip-path="url(#p2e6904286b)" style="fill: none; stroke: #ececec; stroke-width: 1.6; stroke-linecap: square"/>
+" clip-path="url(#p49860c2314)" style="fill: none; stroke: #ececec; stroke-width: 1.6; stroke-linecap: square"/>
     <defs>
-     <path id="m137b5d11b8" d="M 0 2 
+     <path id="m8ce630970b" d="M 0 2 
 C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
 C 1.789267 1.03916 2 0.530406 2 0 
 C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
@@ -1257,16 +1257,16 @@ C -1.03916 1.789267 -0.530406 2 0 2
 z
 " style="stroke: #ececec"/>
     </defs>
-    <g clip-path="url(#p2e6904286b)">
-     <use xlink:href="#m137b5d11b8" x="52.596867" y="222.309644" style="fill: #ececec; stroke: #ececec"/>
-     <use xlink:href="#m137b5d11b8" x="102.281205" y="134.382979" style="fill: #ececec; stroke: #ececec"/>
-     <use xlink:href="#m137b5d11b8" x="151.965542" y="127.845445" style="fill: #ececec; stroke: #ececec"/>
-     <use xlink:href="#m137b5d11b8" x="201.64988" y="125.485725" style="fill: #ececec; stroke: #ececec"/>
-     <use xlink:href="#m137b5d11b8" x="251.334217" y="124.292864" style="fill: #ececec; stroke: #ececec"/>
-     <use xlink:href="#m137b5d11b8" x="301.018554" y="123.44601" style="fill: #ececec; stroke: #ececec"/>
-     <use xlink:href="#m137b5d11b8" x="350.702892" y="120.955737" style="fill: #ececec; stroke: #ececec"/>
-     <use xlink:href="#m137b5d11b8" x="400.387229" y="122.312028" style="fill: #ececec; stroke: #ececec"/>
-     <use xlink:href="#m137b5d11b8" x="450.071566" y="126.253742" style="fill: #ececec; stroke: #ececec"/>
+    <g clip-path="url(#p49860c2314)">
+     <use xlink:href="#m8ce630970b" x="52.596867" y="222.309644" style="fill: #ececec; stroke: #ececec"/>
+     <use xlink:href="#m8ce630970b" x="102.281205" y="134.382979" style="fill: #ececec; stroke: #ececec"/>
+     <use xlink:href="#m8ce630970b" x="151.965542" y="127.845445" style="fill: #ececec; stroke: #ececec"/>
+     <use xlink:href="#m8ce630970b" x="201.64988" y="125.485725" style="fill: #ececec; stroke: #ececec"/>
+     <use xlink:href="#m8ce630970b" x="251.334217" y="124.292864" style="fill: #ececec; stroke: #ececec"/>
+     <use xlink:href="#m8ce630970b" x="301.018554" y="123.44601" style="fill: #ececec; stroke: #ececec"/>
+     <use xlink:href="#m8ce630970b" x="350.702892" y="120.955737" style="fill: #ececec; stroke: #ececec"/>
+     <use xlink:href="#m8ce630970b" x="400.387229" y="122.312028" style="fill: #ececec; stroke: #ececec"/>
+     <use xlink:href="#m8ce630970b" x="450.071566" y="126.253742" style="fill: #ececec; stroke: #ececec"/>
     </g>
    </g>
    <g id="line2d_22">
@@ -1279,9 +1279,9 @@ L 301.018554 137.269624
 L 350.702892 132.403599 
 L 400.387229 132.130185 
 L 450.071566 133.625909 
-" clip-path="url(#p2e6904286b)" style="fill: none; stroke: #e04a42; stroke-width: 2.2; stroke-linecap: square"/>
+" clip-path="url(#p49860c2314)" style="fill: none; stroke: #e04a42; stroke-width: 2.2; stroke-linecap: square"/>
     <defs>
-     <path id="m9b1ee77ba8" d="M 0 2 
+     <path id="m245b882714" d="M 0 2 
 C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
 C 1.789267 1.03916 2 0.530406 2 0 
 C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
@@ -1293,16 +1293,16 @@ C -1.03916 1.789267 -0.530406 2 0 2
 z
 " style="stroke: #e04a42"/>
     </defs>
-    <g clip-path="url(#p2e6904286b)">
-     <use xlink:href="#m9b1ee77ba8" x="52.596867" y="229.470339" style="fill: #e04a42; stroke: #e04a42"/>
-     <use xlink:href="#m9b1ee77ba8" x="102.281205" y="176.403069" style="fill: #e04a42; stroke: #e04a42"/>
-     <use xlink:href="#m9b1ee77ba8" x="151.965542" y="158.83891" style="fill: #e04a42; stroke: #e04a42"/>
-     <use xlink:href="#m9b1ee77ba8" x="201.64988" y="146.508622" style="fill: #e04a42; stroke: #e04a42"/>
-     <use xlink:href="#m9b1ee77ba8" x="251.334217" y="141.398937" style="fill: #e04a42; stroke: #e04a42"/>
-     <use xlink:href="#m9b1ee77ba8" x="301.018554" y="137.269624" style="fill: #e04a42; stroke: #e04a42"/>
-     <use xlink:href="#m9b1ee77ba8" x="350.702892" y="132.403599" style="fill: #e04a42; stroke: #e04a42"/>
-     <use xlink:href="#m9b1ee77ba8" x="400.387229" y="132.130185" style="fill: #e04a42; stroke: #e04a42"/>
-     <use xlink:href="#m9b1ee77ba8" x="450.071566" y="133.625909" style="fill: #e04a42; stroke: #e04a42"/>
+    <g clip-path="url(#p49860c2314)">
+     <use xlink:href="#m245b882714" x="52.596867" y="229.470339" style="fill: #e04a42; stroke: #e04a42"/>
+     <use xlink:href="#m245b882714" x="102.281205" y="176.403069" style="fill: #e04a42; stroke: #e04a42"/>
+     <use xlink:href="#m245b882714" x="151.965542" y="158.83891" style="fill: #e04a42; stroke: #e04a42"/>
+     <use xlink:href="#m245b882714" x="201.64988" y="146.508622" style="fill: #e04a42; stroke: #e04a42"/>
+     <use xlink:href="#m245b882714" x="251.334217" y="141.398937" style="fill: #e04a42; stroke: #e04a42"/>
+     <use xlink:href="#m245b882714" x="301.018554" y="137.269624" style="fill: #e04a42; stroke: #e04a42"/>
+     <use xlink:href="#m245b882714" x="350.702892" y="132.403599" style="fill: #e04a42; stroke: #e04a42"/>
+     <use xlink:href="#m245b882714" x="400.387229" y="132.130185" style="fill: #e04a42; stroke: #e04a42"/>
+     <use xlink:href="#m245b882714" x="450.071566" y="133.625909" style="fill: #e04a42; stroke: #e04a42"/>
     </g>
    </g>
    <g id="patch_3">
@@ -2096,82 +2096,64 @@ z
    </g>
   </g>
   <g id="text_20">
-   <!-- How much of a drop in drug cost Medicaid payments have followed -->
+   <!-- Medicaid payments after a drop in drug cost -->
    <g style="fill: #f2e9e2" transform="translate(0 34.56) scale(0.135 -0.135)">
     <defs>
-     <path id="SortsMillGoudy-Regular-2b" d="M 774 2573 
-L 781 3264 
-Q 781 3750 742 4026 
-Q 723 4186 572 4275 
-Q 422 4365 310 4365 
-Q 198 4365 163 4406 
-Q 128 4448 128 4474 
-Q 128 4544 307 4544 
-L 1030 4518 
-L 1594 4531 
-Q 1734 4531 1734 4442 
-Q 1734 4333 1510 4333 
-Q 1382 4333 1324 4070 
-Q 1267 3808 1267 3533 
-L 1267 3296 
-L 1254 2707 
-Q 1254 2547 1292 2502 
-Q 1331 2458 1472 2458 
-L 2522 2464 
-Q 2522 2464 3731 2451 
-Q 3802 2451 3802 3341 
-L 3802 3686 
-Q 3802 4166 3610 4275 
-Q 3533 4320 3453 4333 
-Q 3373 4346 3318 4368 
-Q 3264 4390 3264 4454 
-Q 3264 4518 3514 4518 
-L 4134 4506 
-L 4634 4518 
-Q 4781 4518 4781 4435 
-Q 4781 4352 4691 4352 
-Q 4512 4352 4419 4243 
-Q 4326 4134 4326 3955 
-L 4294 1440 
-L 4294 1203 
-L 4320 614 
-Q 4320 198 4858 141 
-Q 4934 141 4934 70 
-Q 4934 26 4870 13 
-Q 4806 0 4621 0 
-L 4128 32 
-L 3526 0 
-L 3418 0 
-Q 3328 0 3312 25 
-Q 3296 51 3296 86 
-Q 3296 122 3360 154 
-Q 3424 186 3501 205 
-Q 3578 224 3648 282 
-Q 3782 378 3782 883 
-L 3802 2016 
-Q 3802 2112 3725 2150 
-Q 3648 2189 3475 2189 
-Q 3302 2189 2957 2176 
-L 2611 2170 
-L 1434 2189 
-Q 1338 2189 1306 2150 
-Q 1274 2112 1274 1952 
-L 1248 1165 
-L 1248 890 
-Q 1248 614 1299 480 
-Q 1350 346 1549 218 
-Q 1600 186 1734 186 
-Q 1946 186 1946 115 
-Q 1946 0 1741 0 
-L 1210 26 
-L 518 -6 
-Q 218 -6 218 90 
-Q 218 179 416 205 
-Q 493 211 576 284 
-Q 659 358 684 483 
-Q 710 608 742 1158 
-Q 774 1709 774 2208 
-L 774 2573 
+     <path id="SortsMillGoudy-Regular-53" d="M 640 -397 
+L 659 1370 
+L 659 1510 
+Q 659 2042 611 2218 
+Q 563 2394 358 2394 
+Q 250 2394 224 2410 
+Q 198 2426 198 2461 
+Q 198 2496 252 2515 
+Q 307 2534 473 2585 
+Q 640 2637 857 2742 
+Q 1075 2848 1094 2848 
+Q 1178 2848 1178 2765 
+L 1152 2387 
+Q 1152 2336 1165 2336 
+Q 1178 2336 1226 2381 
+Q 1274 2426 1350 2493 
+Q 1427 2560 1536 2624 
+Q 1786 2778 2131 2778 
+Q 2701 2778 3001 2403 
+Q 3302 2029 3302 1462 
+Q 3302 896 2928 419 
+Q 2554 -58 1926 -58 
+Q 1632 -58 1449 3 
+Q 1267 64 1196 125 
+Q 1126 186 1104 186 
+Q 1082 186 1082 134 
+L 1082 -653 
+Q 1082 -774 1190 -954 
+Q 1261 -1069 1405 -1088 
+Q 1549 -1107 1648 -1113 
+Q 1747 -1120 1747 -1200 
+Q 1747 -1280 1530 -1280 
+Q 1491 -1280 1324 -1267 
+Q 1158 -1254 864 -1254 
+L 461 -1274 
+Q 320 -1274 281 -1261 
+Q 243 -1248 243 -1200 
+Q 243 -1152 304 -1126 
+Q 365 -1101 441 -1081 
+Q 518 -1062 579 -924 
+Q 640 -787 640 -525 
+L 640 -397 
+z
+M 1082 1229 
+L 1088 909 
+Q 1088 685 1184 525 
+Q 1280 365 1434 282 
+Q 1715 134 2029 134 
+Q 2445 134 2665 438 
+Q 2886 742 2886 1216 
+Q 2886 1690 2614 2074 
+Q 2342 2458 1882 2458 
+Q 1555 2458 1299 2253 
+Q 1165 2150 1123 1974 
+Q 1082 1798 1082 1229 
 z
 " transform="scale(0.015625)"/>
      <path id="SortsMillGoudy-Regular-50" d="M 634 1331 
@@ -2268,132 +2250,55 @@ Q 550 269 592 403
 Q 634 538 634 1331 
 z
 " transform="scale(0.015625)"/>
-     <path id="SortsMillGoudy-Regular-53" d="M 640 -397 
-L 659 1370 
-L 659 1510 
-Q 659 2042 611 2218 
-Q 563 2394 358 2394 
-Q 250 2394 224 2410 
-Q 198 2426 198 2461 
-Q 198 2496 252 2515 
-Q 307 2534 473 2585 
-Q 640 2637 857 2742 
-Q 1075 2848 1094 2848 
-Q 1178 2848 1178 2765 
-L 1152 2387 
-Q 1152 2336 1165 2336 
-Q 1178 2336 1226 2381 
-Q 1274 2426 1350 2493 
-Q 1427 2560 1536 2624 
-Q 1786 2778 2131 2778 
-Q 2701 2778 3001 2403 
-Q 3302 2029 3302 1462 
-Q 3302 896 2928 419 
-Q 2554 -58 1926 -58 
-Q 1632 -58 1449 3 
-Q 1267 64 1196 125 
-Q 1126 186 1104 186 
-Q 1082 186 1082 134 
-L 1082 -653 
-Q 1082 -774 1190 -954 
-Q 1261 -1069 1405 -1088 
-Q 1549 -1107 1648 -1113 
-Q 1747 -1120 1747 -1200 
-Q 1747 -1280 1530 -1280 
-Q 1491 -1280 1324 -1267 
-Q 1158 -1254 864 -1254 
-L 461 -1274 
-Q 320 -1274 281 -1261 
-Q 243 -1248 243 -1200 
-Q 243 -1152 304 -1126 
-Q 365 -1101 441 -1081 
-Q 518 -1062 579 -924 
-Q 640 -787 640 -525 
-L 640 -397 
-z
-M 1082 1229 
-L 1088 909 
-Q 1088 685 1184 525 
-Q 1280 365 1434 282 
-Q 1715 134 2029 134 
-Q 2445 134 2665 438 
-Q 2886 742 2886 1216 
-Q 2886 1690 2614 2074 
-Q 2342 2458 1882 2458 
-Q 1555 2458 1299 2253 
-Q 1165 2150 1123 1974 
-Q 1082 1798 1082 1229 
-z
-" transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#SortsMillGoudy-Regular-2b"/>
-    <use xlink:href="#SortsMillGoudy-Regular-52" transform="translate(79.09375 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-5a" transform="translate(130.890625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(205.6875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-50" transform="translate(226.984375 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-58" transform="translate(308.6875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-46" transform="translate(366.28125 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-4b" transform="translate(410.984375 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(469.6875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-52" transform="translate(490.984375 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-49" transform="translate(545.6875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(580.1875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-44" transform="translate(601.484375 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(647.578125 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-47" transform="translate(668.875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-55" transform="translate(724.375 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-52" transform="translate(761.875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-53" transform="translate(815.578125 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(871.078125 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-4c" transform="translate(892.375 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-51" transform="translate(920.78125 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(979.875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-47" transform="translate(1001.171875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-55" transform="translate(1056.671875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-58" transform="translate(1094.171875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-4a" transform="translate(1151.765625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(1200.5625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-46" transform="translate(1221.859375 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-52" transform="translate(1267.0625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-56" transform="translate(1321.765625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-57" transform="translate(1361.0625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(1395.265625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-30" transform="translate(1416.5625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-48" transform="translate(1506.96875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-47" transform="translate(1553.5625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-4c" transform="translate(1610.0625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-46" transform="translate(1637.96875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-44" transform="translate(1683.171875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-4c" transform="translate(1729.265625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-47" transform="translate(1757.171875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(1813.671875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-53" transform="translate(1834.96875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-44" transform="translate(1890.46875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-5c" transform="translate(1935.15625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-50" transform="translate(1984.953125 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-48" transform="translate(2066.65625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-51" transform="translate(2113.25 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-57" transform="translate(2171.34375 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-56" transform="translate(2205.546875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(2244.84375 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-4b" transform="translate(2266.140625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-44" transform="translate(2324.84375 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-59" transform="translate(2369.53125 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-48" transform="translate(2418.921875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(2465.515625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-49" transform="translate(2486.8125 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-52" transform="translate(2519.3125 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-4f" transform="translate(2573.515625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-4f" transform="translate(2601.421875 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-52" transform="translate(2628.328125 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-5a" transform="translate(2680.125 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-48" transform="translate(2752.015625 0)"/>
-    <use xlink:href="#SortsMillGoudy-Regular-47" transform="translate(2798.609375 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-30"/>
+    <use xlink:href="#SortsMillGoudy-Regular-48" transform="translate(90.40625 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-47" transform="translate(137 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-4c" transform="translate(193.5 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-46" transform="translate(221.40625 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-44" transform="translate(266.609375 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-4c" transform="translate(312.703125 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-47" transform="translate(340.609375 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(397.109375 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-53" transform="translate(418.40625 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-44" transform="translate(473.90625 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-5c" transform="translate(518.59375 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-50" transform="translate(568.390625 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-48" transform="translate(650.09375 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-51" transform="translate(696.6875 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-57" transform="translate(754.78125 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-56" transform="translate(788.984375 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(828.28125 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-44" transform="translate(849.578125 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-49" transform="translate(895.671875 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-57" transform="translate(930.171875 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-48" transform="translate(964.375 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-55" transform="translate(1010.96875 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(1048.46875 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-44" transform="translate(1069.765625 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(1115.859375 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-47" transform="translate(1137.15625 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-55" transform="translate(1192.65625 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-52" transform="translate(1230.15625 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-53" transform="translate(1283.859375 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(1339.359375 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-4c" transform="translate(1360.65625 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-51" transform="translate(1389.0625 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(1448.15625 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-47" transform="translate(1469.453125 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-55" transform="translate(1524.953125 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-58" transform="translate(1562.453125 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-4a" transform="translate(1620.046875 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-3" transform="translate(1668.84375 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-46" transform="translate(1690.140625 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-52" transform="translate(1735.34375 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-56" transform="translate(1790.046875 0)"/>
+    <use xlink:href="#SortsMillGoudy-Regular-57" transform="translate(1829.34375 0)"/>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p2e6904286b">
+  <clipPath id="p49860c2314">
    <rect x="42.66" y="95.04" width="412.38" height="194.4"/>
   </clipPath>
  </defs>
