@@ -153,8 +153,7 @@ costs 4.5. Higher pay gave back 4.5. The rate was 3.94% in 2019 and
 households than saving does. Tax law has changed the share little since 2005–09 (−0.4).</p>
 <p class="note">Each part is the average effect of switching that input from the earlier period to 2020–24, over every order
 of switching the six, so the parts add up to the total. Starter-home costs are the price, property-tax rate, insurance and
-age of the home. Pay includes which states workers live in. Partners are switched by reweighting each period’s workers,
-within each state, to the other period’s mix of single, married and partnered.</p>
+age of the home. Pay includes which states workers live in. For the change in partners, I reweighted each period’s workers, within each state, to the other period’s mix of single, married and partnered.</p>
 
 <h2>By state, in each period</h2>
 <div class="grid2"><div><svg viewBox="-4 -4 478 331" role="img" aria-label="Map, 2000 census" class="map">
@@ -803,23 +802,20 @@ Every period: <a href="data/states-by-period.csv">states-by-period.csv</a> and <
 
 <h2>Method</h2>
 <ul class="note">
-<li><b>Same model in every period:</b> households (a spouse’s or partner’s earnings count; IPUMS links unmarried
+<li><b>Same model in every period:</b> households (including a spouse’s or partner’s earnings; IPUMS links unmarried
 partners in all four files), 5% down, money left after bills, a payment of at most 50% of gross pay, and savings within
 5 years.</li>
 <li><b>Prices as of each period’s final year:</b> home values reflated within the period by the state FHFA index,
 rents by the CPI rent index, the final year’s average 30-year rate (2000 census 8.05%, 2005–2009 5.04%, 2015–2019 3.94%, 2020–2024 6.72%),
-then everything in 2024 dollars by CPI-U. The 2005–09 period is therefore priced as of 2009, after the crash, not at
-the 2006 peak, as every period is priced at its final year. Earnings: the census reports 1999 income; the ACS files state income in their final year’s dollars.</li>
+then everything in 2024 dollars by CPI-U. The 2005–09 period therefore uses 2009 prices, from after the crash, rather than those of the 2006 peak. Earnings: the census reports 1999 income; the ACS files state income in their final year’s dollars.</li>
 <li><b>Tax law:</b> each period’s workers pay that period’s federal and state income taxes and federal payroll tax,
 applied to the same real earnings (<a href="tax-law.html">Phase 11</a>: NBER’s TAXSIM 35, run locally, anchored to PolicyEngine-US for 2024;
-federal law also coded from the IRS revenue procedures as a check). A period’s law is that of its final year: 2000, 2009,
+I also coded federal law from the IRS revenue procedures as a check). A period’s law is that of its final year: 2000, 2009,
 2019 or 2024. Owners deduct mortgage interest, property tax and state income tax under that year’s rules when it beats the
 standard deduction (<a href="states.html">Phase 1</a>).</li>
 <li><b>Held at 2024:</b> local income-tax rates, state payroll programs, living costs, utilities, BEA price levels and
 maintenance costs by decade built.</li>
-<li><b>Bracketed values:</b> the 2000 census and the 2005–09 file report home value in 24 brackets. Values are spread
-within each bracket following the shape of continuous 2020–24 values (round numbers sit at bracket floors). Tested
-on 2015–19 values put into the same brackets: state starter prices come out 0.9% off on
+<li><b>Bracketed values:</b> the 2000 census and the 2005–09 file report home value in 24 brackets. I spread values within each bracket to follow the shape of continuous 2020–24 values (round numbers sit at bracket floors). When I put 2015–19 values into the same brackets as a test, state starter prices came out 0.9% off on
 average (−0.7% bias), against 2.6% for an even spread.</li>
 <li><b>Recent buyers:</b> moved in within 23 months in the ACS; within about 15 months (1999–2000) in the census,
 whose next category is 2–5 years.</li>

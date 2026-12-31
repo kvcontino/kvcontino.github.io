@@ -70,7 +70,7 @@ law (medians over the 50 states and DC). Counting state law as well as federal m
 <h2>Six parts of the change</h2>
 <div class="tablewrap"><table><thead><tr><th>Change to 2020–24 (points)</th><th>Starting share</th><th>Total</th>
 <th>Fewer partners</th><th>Pay (own and partner’s)</th><th>Tax law</th><th>Starter-home prices and costs</th><th>Rent while saving</th><th>Mortgage rate</th></tr></thead><tr class='us'><td>From 2000</td><td>51.2%</td><td>−12.5</td><td>−4.8</td><td>+0.9</td><td>+1.7</td><td>−12.1</td><td>−0.6</td><td>+2.4</td></tr><tr class=''><td class=note>federal law only</td><td>51.3%</td><td>−12.6</td><td>−4.8</td><td>+0.9</td><td>+1.6</td><td>−12.1</td><td>−0.6</td><td>+2.4</td></tr><tr class=''><td class=note>2024 law throughout</td><td>53.2%</td><td>−14.5</td><td>−4.8</td><td>+0.8</td><td>+0.0</td><td>−12.6</td><td>−0.4</td><td>+2.5</td></tr><tr class='us'><td>From 2005–09</td><td>47.6%</td><td>−8.9</td><td>−1.9</td><td>+4.7</td><td>−0.4</td><td>−7.6</td><td>−0.6</td><td>−3.1</td></tr><tr class=''><td class=note>federal law only</td><td>47.8%</td><td>−9.1</td><td>−1.9</td><td>+4.8</td><td>−0.6</td><td>−7.6</td><td>−0.6</td><td>−3.1</td></tr><tr class=''><td class=note>2024 law throughout</td><td>47.2%</td><td>−8.5</td><td>−1.9</td><td>+4.8</td><td>+0.0</td><td>−7.7</td><td>−0.4</td><td>−3.2</td></tr><tr class='us'><td>From 2015–19</td><td>43.7%</td><td>−5.0</td><td>+0.5</td><td>+4.5</td><td>−0.0</td><td>−4.5</td><td>−0.3</td><td>−5.2</td></tr><tr class=''><td class=note>federal law only</td><td>43.8%</td><td>−5.1</td><td>+0.5</td><td>+4.5</td><td>−0.1</td><td>−4.5</td><td>−0.3</td><td>−5.2</td></tr><tr class=''><td class=note>2024 law throughout</td><td>43.7%</td><td>−5.0</td><td>+0.4</td><td>+4.4</td><td>+0.0</td><td>−4.5</td><td>−0.3</td><td>−5.2</td></tr></table></div>
-<p>The other five parts hardly depend on which tax law is used: each differs by at most 0.5 points between each
+<p>The other five parts hardly depend on which tax law I use: each differs by at most 0.5 points between each
 period’s own law and 2024 law throughout. Starter homes are the largest part of the decline from 2000 and from 2005–09; from 2015–19 the largest is the mortgage rate (−5.2).</p>
 
 <h2>Method</h2>
@@ -78,26 +78,24 @@ period’s own law and 2024 law throughout. Starter homes are the largest part o
 <li><b>Period law:</b> NBER’s TAXSIM 35 (its WebAssembly build, shipped in the CRAN package usincometaxes 0.7.1, run
 locally on a synthetic grid of earnings with no survey records) gives federal and state income tax and federal payroll
 tax for 2000, 2009 and 2019 law, for single filers and married couples filing jointly with no dependents, $0 to
-$400,000. Federal law was also coded by hand from the IRS revenue procedures; in Texas, with no state income tax, the
+$400,000. I also coded federal law by hand from the IRS revenue procedures; in Texas, with no state income tax, the
 two agree within $2.30 up to $150,000 (a rounding of the 2000 earned income credit’s phase-out). The hand-coded law
 reproduces PolicyEngine-US for 2019 and 2024 to the cent.</li>
 <li><b>Anchored at 2024:</b> TAXSIM 35 stops at 2023 law, so each period’s TAXSIM taxes replace PolicyEngine-US’s 2024
 federal and state income tax and federal payroll tax. For a single filer earning $40,000, TAXSIM’s 2022 state tax and
 PolicyEngine’s 2024 differ by a median $60 across the 41 states (with DC) that tax that income in 2024, which
 covers two years of law changes and both tools’ differences; the large gaps match the 2023–24 rate cuts (Arkansas,
-West Virginia, Kentucky, Montana and others), and Oregon, where TAXSIM’s 2022–23 law is broken (not used here).</li>
+West Virginia, Kentucky, Montana and others), and Oregon, where TAXSIM’s 2022–23 law is broken (I did not use it).</li>
 <li><b>Which year’s law:</b> each period uses the law of its final year: 2000, 2009, 2019 and 2024.</li>
 <li><b>Owner’s deduction:</b> owners itemize mortgage interest, property tax and state income tax under each year’s rules
-when that beats the standard deduction (<a href="states.html">Phase 1</a>). Only federal tax is counted.</li>
+when that beats the standard deduction (<a href="states.html">Phase 1</a>). I counted only federal tax.</li>
 <li><b>Federal and state together:</b> under 2000 and 2009 law a filer could itemize state income tax. On this grid,
 where state income tax is the only itemized deduction, that lowers federal tax only for single filers earning above
 about $105,000 in 2024 dollars; TAXSIM’s federal tax carries it.</li>
-<li><b>Real earnings:</b> each period’s law is applied to earnings deflated to that year by CPI-U, and the tax
-reflated, so the comparison is law against law at the same real pay. Since 2018 federal brackets have been indexed to
-a slower measure than CPI-U, so 2019 law is slightly lighter than 2024’s for the same real pay: a single filer’s 2019
+<li><b>Real earnings:</b> I deflated earnings to each period’s year by CPI-U, applied that year’s law and reflated the tax, so the comparison is law against law at the same real pay. Since 2018 federal law has indexed the brackets to a slower measure than CPI-U, so 2019 law is slightly lighter than 2024’s for the same real pay: a single filer’s 2019
 standard deduction is worth $14,969 in 2024 dollars, against 2024’s $14,600.</li>
 <li><b>Held at 2024:</b> local income taxes and state payroll programs (disability, paid leave, Alaska’s unemployment
-insurance). The 2000 census reports 1999 earnings; 2000 law is used.</li>
+insurance). The 2000 census reports 1999 earnings; I used 2000 law.</li>
 </ul>
 
 <p class="pagenav"><a href="small-counties.html">Phase 10: Small counties</a> &middot; <a href="./">All eleven reports</a></p>

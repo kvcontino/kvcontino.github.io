@@ -13,9 +13,7 @@ image:
 <style>{% include homeownership-reach/reports.css %}</style>
 {% raw %}
 <p class="dek">At least a third of young workers could buy the typical home in most of Pittsburgh but almost nowhere in Los Angeles.</p>
-<p class="about">Phase 8 of <a href="./">Starter-Home Affordability for Young Workers</a>: five metros by neighborhood (Census tract). Each young
-full-time worker’s household gets a price ceiling, the most it could pay and still buy within five years. Each
-neighborhood’s typical home is set against those ceilings. The people and tests are those of <a href="states.html">Phase 1</a>. December 2026.</p>
+<p class="about">Phase 8 of <a href="./">Starter-Home Affordability for Young Workers</a>: five metros by neighborhood (Census tract). I worked out a price ceiling for each young full-time worker’s household, the most it could pay and still buy within five years, and compared each neighborhood’s typical home with those ceilings. The people and tests are those of <a href="states.html">Phase 1</a>. December 2026.</p>
 
 <div class="card"><b>96%</b><span>of Pittsburgh’s neighborhoods have a typical home that at least a third of the metro’s young workers could buy.</span></div>
 
@@ -8109,7 +8107,7 @@ neighborhood’s typical home is set against those ceilings. The people and test
 <text x="220.9" y="279.7" class="tick" style="paint-order:stroke;stroke:#000000;stroke-width:3px;fill:#e8e8e8">city hall</text>
 </svg></figure></div>
 <p class="note"><b>Read the patterns, not individual tracts.</b> Tract values carry large sampling error that the maps do
-not show. Tracts are colored by the share of the whole metro’s young worker households (not the tract’s own
+not show. The color shows the share of the whole metro’s young worker households (not the tract’s own
 residents) whose ceiling covers the tract’s typical owner-occupied home. Gray: no owner-occupied homes. Hover for
 values. The circle marks city hall.</p>
 
@@ -8117,7 +8115,7 @@ values. The circle marks city hall.</p>
 <p>In every metro at least a quarter of young workers’ households could not buy a home at any price. Their pay after taxes
 does not cover living costs plus either the rent paid while saving or the fixed costs of owning (insurance, upkeep and
 utilities). Most single young workers are in that position in all five metros. A household’s
-ceiling is the lowest price allowed by three tests: the lender’s limit, the money left after owning and living costs, and
+ceiling is the lowest of the prices that three tests allow: the lender’s limit, the money left after owning and living costs, and
 the savings needed within five years. The share with any ceiling at
 all runs from 40% in Los Angeles to 67% in
 Pittsburgh. The share whose ceiling reaches the metro’s starter price is
@@ -8180,10 +8178,9 @@ Pittsburgh. The share whose ceiling reaches the metro’s starter price is
 </svg></div>
 <p>Rent keeps most of these households from saving: 63% of them nationally could cover living costs
 but would have nothing left after rent. Another 29% could not cover the living-cost budget at
-all. The tests are applied in the order shown and each household is counted at the first one it fails, so some of them
+all. I applied the tests in the order shown and counted each household at the first one it fails, so some of them
 could not carry the costs of owning either.</p>
-<p>The living-cost budget is the Consumer Expenditure Survey’s average for one person aged 25–34, trimmed to a saver’s:
-$24,605 a year outside housing, scaled by local prices, and half again as much for a couple. It is the same for every
+<p>The living-cost budget starts from the Consumer Expenditure Survey’s average for one person aged 25–34, which I trimmed to a saver’s: $24,605 a year outside housing. I scaled it by local prices and added half again for a couple. It is the same for every
 household, though people with lower pay spend less.</p>
 <div class="tablewrap"><table><thead><tr><th>Living-cost budget (one person)</th><th>United States</th><th>Pittsburgh</th><th>Chicago</th><th>Tampa</th><th>Boston</th><th>Los Angeles</th>
 <th>US: could not buy at any price</th><th>Match with the state ranking used here (rank r)</th></tr></thead><tr><td>50% ($12,302)</td><td>53%</td><td>70%</td><td>60%</td><td>48%</td><td>38%</td><td>13%</td><td>22%</td><td>0.94</td></tr><tr><td>60% ($14,763)</td><td>51%</td><td>68%</td><td>57%</td><td>46%</td><td>38%</td><td>13%</td><td>27%</td><td>0.95</td></tr><tr><td>70% ($17,224)</td><td>48%</td><td>65%</td><td>53%</td><td>44%</td><td>37%</td><td>13%</td><td>31%</td><td>0.96</td></tr><tr><td>80% ($19,684)</td><td>45%</td><td>61%</td><td>51%</td><td>41%</td><td>37%</td><td>13%</td><td>35%</td><td>0.98</td></tr><tr><td>90% ($22,144)</td><td>42%</td><td>57%</td><td>47%</td><td>38%</td><td>35%</td><td>13%</td><td>40%</td><td>0.99</td></tr><tr class="us"><td>100% ($24,605)</td><td>39%</td><td>53%</td><td>44%</td><td>35%</td><td>34%</td><td>13%</td><td>44%</td><td>1.00</td></tr><tr><td>110% ($27,066)</td><td>36%</td><td>50%</td><td>41%</td><td>33%</td><td>32%</td><td>12%</td><td>48%</td><td>1.00</td></tr><tr><td>120% ($29,526)</td><td>33%</td><td>46%</td><td>37%</td><td>30%</td><td>30%</td><td>11%</td><td>52%</td><td>0.99</td></tr></table></div>
@@ -8261,20 +8258,18 @@ stock. Across tracts, reach is unrelated to the share of residents aged 25–34 
 <h2>Method</h2>
 <ul class="note">
 <li><b>Ceilings:</b> each of the model’s three tests gives a maximum price; a household’s
-ceiling is the lowest of the three. The owner’s tax deduction rises with the price, so the ceiling is solved by
-iteration. Inputs are each metro’s Phase 2 values (property-tax rate, insurance, maintenance
+ceiling is the lowest of the three. The owner’s tax deduction rises with the price, so I solved for the ceiling by iteration. Inputs are each metro’s Phase 2 values (property-tax rate, insurance, maintenance
 and catch-up repairs, 1BR rent, metro price levels from BEA, local income tax; Pittsburgh’s metro rate
 1.46%). The households are young full-time workers living in the metro’s
 labor market, with their spouse’s or partner’s earnings.</li>
 <li><b>Tracts:</b> ACS 5-year 2020–24 table B25075 (value of owner-occupied homes, 26 brackets, interpolated within
-each). A tract’s typical home is its median. Self-reported values of all homes are not purchase prices, so each
-tract’s median is placed by its percentile in the metro’s owner-occupied stock and priced at the same percentile of
+each). A tract’s typical home is its median. Self-reported values of all homes are not purchase prices, so I took the percentile of each tract’s median in the metro’s owner-occupied stock and used the price at the same percentile of
 the metro’s 2–3 bedroom recent purchases (Phase 1’s starter pool, 2024 market prices). Tracts are the 2020
 tracts of each metro’s 2023 counties. Tract estimates carry sampling error, often large, that the maps do not
 show.</li>
 <li><b>Distances:</b> straight-line from city hall to each tract’s interior point; medians weighted by owner-occupied
 homes, by starter-priced homes (the cheapest 40% of the metro’s stock in each tract), or by people aged 25–34.</li>
-<li><b>Maps:</b> each map is framed on the tracts that have owner-occupied homes, so offshore islands without
+<li><b>Maps:</b> I framed each map on the tracts that have owner-occupied homes, so offshore islands without
 any (San Clemente) fall outside the frame. Every tract stays in every number. Missing from the boundary files: Chicago: 4 tracts; Tampa: 6 tracts; Boston: 4 tracts; Los Angeles: 4 tracts.</li>
 </ul>
 

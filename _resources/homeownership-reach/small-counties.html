@@ -14,8 +14,7 @@ image:
 {% raw %}
 <p class="dek">34% of small counties differ from the rest of their state by more than the margin of error.</p>
 <p class="about">Phase 10 of <a href="./">Starter-Home Affordability for Young Workers</a>: small counties. The survey can estimate 463 large
-counties directly. The other 2,664 counties, home to 98 million people, are estimated here:
-young full-time workers from each county’s labor market against a starter home priced for the county. The data and tests
+counties directly. I estimated the other 2,664 counties, home to 98 million people, by testing young full-time workers from each county’s labor market against a starter-home price for that county. The data and tests
 are those of <a href="states.html">Phase 1</a>. December 2026.</p>
 
 <div class="card"><b>5 points</b><span>is the median distance between a small county’s share and the figure for the rest of its state.</span></div>
@@ -3234,16 +3233,15 @@ are those of <a href="states.html">Phase 1</a>. December 2026.</p>
 </svg></div>
 <p class="note">Hover for values. Small counties’ margins are wide (a median ±7 points at 90%):
 read the pattern within a state, not the ranking of neighbors. 16 small counties have no estimate
-(gray), because their county tables are suppressed or their PUMA has too few sales. One large county, Imperial County, CA,
+(gray), because Census suppressed their county tables or their PUMA has too few sales. One large county, Imperial County, CA,
 also has too few sales to price.</p>
 
 <h2>Differences at state lines</h2>
 <p>Part of the jump at some state lines comes from the method. The survey has too few young workers in most small counties,
-so a county outside any metro is tested against all the nonmetro workers in its state. Neighboring counties differ by an
+so for a county outside any metro I tested all the nonmetro workers in its state. Neighboring counties differ by an
 average of 6.0 points within states and 7.6 points across state lines.</p>
 <p>The widest gap is between Montana and North Dakota. Small counties on the Dakota side of the Montana line average
-27 points higher than their Montana neighbors. Tested against the same workers, the two sides
-differ by 3 to 4 points. The rest is the difference between the states’ workers: median household
+27 points higher than their Montana neighbors. When I tested the same workers on both sides, the gap shrank to 3 to 4 points. The rest is the difference between the states’ workers: median household
 pay outside metros is $59,028 in Montana, $87,093 in North Dakota and $69,999 in South
 Dakota. A sharp change at a state line shows how two states’ rural workers differ, not how two neighboring counties
 do.</p>
@@ -6031,11 +6029,9 @@ The lowest is Teton County, WY (2%, starter home $1,244,790); the highest Sioux 
 
 <h2>Method and accuracy of the county estimates</h2>
 <p>A small county has too few home sales in the survey to price its own starter home, but Census publishes its value
-brackets, rents and property taxes. Each county starts from the PUMA that holds most of its people and scales that
-PUMA’s starter price, one-bedroom rent and property-tax rate by the county-to-PUMA ratio in those tables (the 40th
+brackets, rents and property taxes. For each county I started from the PUMA that holds most of its people and scaled that PUMA’s starter price, one-bedroom rent and property-tax rate by the county-to-PUMA ratio in those tables (the 40th
 percentile of all owner-occupied homes for price). Insurance, upkeep and repairs stay at the PUMA’s.</p>
-<p>The check runs the same method one level up, where the answer is known: 1,460 PUMAs inside
-285 large counties, each predicted from its county and compared with its own survey estimate.
+<p>To check the method, I ran it one level up, where the survey gives the answer. I predicted 1,460 PUMAs inside 285 large counties from their counties and compared each with its own survey estimate.
 The prediction tracks how a PUMA differs from its county (r = 0.81). Its error beyond the survey’s own
 sampling noise is 3.0 points, against 4.1 for simply giving each PUMA
 its county’s value: the model removes 47% of that error variance. Each small county’s margin adds the
@@ -7527,7 +7523,7 @@ state’s nonmetro balance; otherwise its PUMA’s labor market.</li>
 B25031 (median 1BR gross rent; B25064 all units when suppressed), B01003.</li>
 <li><b>Shares:</b> each household’s price ceiling (<a href="neighborhoods.html">Phase 8</a>), including the owner’s tax deduction. Applied to whole PUMAs, it
 reproduces Phase 2’s shares.</li>
-<li><b>Limits:</b> the model error was measured on PUMAs of 100,000 or more people; county tables for the smallest
+<li><b>Limits:</b> I measured the model error on PUMAs of 100,000 or more people; county tables for the smallest
 counties are noisier than that, so their margins are, if anything, too narrow.</li>
 </ul>
 <details><summary>No estimate (16)</summary><p class="note">Starr County, TX (parent PUMA thin); Zapata County, TX (parent PUMA thin); Duval County, TX (parent PUMA thin); Dimmit County, TX (parent PUMA thin); La Salle County, TX (parent PUMA thin); Jim Hogg County, TX (parent PUMA thin); Crockett County, TX (ACS table suppressed); Quitman County, GA (ACS table suppressed); Denali Borough, AK (ACS table suppressed); Edwards County, TX (ACS table suppressed); Lake and Peninsula Borough, AK (ACS table suppressed); Issaquena County, MS (ACS table suppressed); McMullen County, TX (parent PUMA thin); Kenedy County, TX (ACS table suppressed); Kalawao County, HI (ACS table suppressed); Loving County, TX (ACS table suppressed).</p></details>

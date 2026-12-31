@@ -14,20 +14,15 @@ image:
 {% raw %}
 <p class="dek">The monthly cost of owning keeps most young workers from buying a starter home.</p>
 <p class="about">Phase 1 of <a href="./">Starter-Home Affordability for Young Workers</a>: the 50 states and DC. The workers are aged 25–29 and
-worked full-time all year. The data are the Census Bureau’s 2020–2024 American Community Survey (ACS), with prices
-brought to 2024. December 2026.</p>
+worked full-time all year. The data are the Census Bureau’s 2020–2024 American Community Survey (ACS), and I brought its prices to 2024. December 2026.</p>
 
 <div class="card"><b>39%</b><span>of full-time workers aged 25 to 29 live in a household that could buy a starter home in their state within five years.</span></div>
 
 <p>46% of these workers live with a spouse or partner (28% are married).
-They are tested on the couple’s combined earnings, taxed jointly if married, with living costs half again a single
-person’s. Everyone else is tested on their own pay. If no one could count a partner’s pay,
-23% could buy.</p>
+I tested them on the couple’s combined earnings, with joint taxes for married couples and living costs half again a single person’s. For workers without a partner, I used their own pay. Without any partner’s pay, 23% of all workers could buy.</p>
 <p>Each household faces two tests. <b>Can they afford to own?</b> The payment must be within what a lender approves (at
-most 50% of gross pay). Money must also be left after taxes, the payment, maintenance, utilities
-and modest living costs. Taxes include the deduction owners get for mortgage interest and property tax. <b>Can they save
-what buying takes?</b> They need a 5% down payment, 3% closing costs, three months of post-purchase costs and a repair
-reserve, saved within five years from what is left after rent and living costs.</p>
+most 50% of gross pay). The household must also have money left after taxes, the payment, maintenance, utilities and modest living costs. Taxes include the deduction owners get for mortgage interest and property tax. <b>Can they save
+what buying takes?</b> Within five years they must save a 5% down payment, 3% closing costs, three months of post-purchase costs and a repair reserve, out of the pay left after taxes, rent and living costs.</p>
 <p><b>The first test decides the outcome.</b> No household passes the first test and fails the second. Owning costs more each month than renting, so a household that can
 carry the home could usually have saved while paying rent. Most workers who fail
 the first test fail the second too: 52% of all workers fail both, and another 9% could
@@ -823,11 +818,10 @@ the diamonds mark those incomes against the spread of household earnings.</p>
 <text x="892" y="952" class="tick">single</text>
 <text x="302.8523076923077" y="952" class="tick">US 39%</text>
 </svg></div>
-<p class="note">Hover any row or state for its values. Earnings above $240k are clipped at the axis end (›).</p>
+<p class="note">Hover any row or state for its values. The chart cuts off earnings above $240k at the axis end (›).</p>
 
 <h2>Maintenance costs</h2>
-<p>The national share runs from 36% to 40% under the maintenance
-costs tried here. The model uses what owners of lower-value homes report spending, a median of
+<p>The national share runs from 36% to 40% under the maintenance costs I tried. The model uses what owners of lower-value homes report spending, a median of
 $2,985 a year across states. That is spending rather than need: owners who put off repairs
 pull the figure down.</p>
 <div class="tablewrap"><table><thead><tr><th>Maintenance</th><th>Median state, a year</th><th>Share who could buy</th></tr></thead><tr><td class="place">What owners report spending (used here)</td><td>$2,985</td><td>38.7%</td></tr><tr><td>Half of that</td><td>$1,493</td><td>40.2%</td></tr><tr><td class="place">One and a half times that</td><td>$4,478</td><td>37.2%</td></tr><tr><td>1% of the home’s price</td><td>$2,995</td><td>38.6%</td></tr><tr><td>2% of the home’s price</td><td>$5,990</td><td>35.5%</td></tr></table></div>
@@ -843,34 +837,28 @@ starter price band (30th–50th percentile) built before 1960.</p>
 <li><b>People:</b> ages 25–29, worked 50–52 weeks at 35+ usual hours, earnings &gt; 0, not in group quarters
 (520,706 records). Earnings are wages plus self-employment income, in 2024 dollars.</li>
 <li><b>Household:</b> a spouse or unmarried partner in the same home (IPUMS attaches either) adds their earnings,
-whatever their age or hours; a couple with one earner is still a couple. Married couples are taxed jointly
-(PolicyEngine-US, both aged 27, pay split equally), partners as two single filers. A couple’s living costs are 1.5
+whatever their age or hours; a couple with one earner is still a couple. I taxed married couples jointly (PolicyEngine-US, both aged 27, with pay split equally) and partners as two single filers. A couple’s living costs are 1.5
 times a single person’s (the OECD-modified scale), in the residual test, the savings and the reserve; they still rent
-a 1-bedroom while saving. Each worker counts once, so a couple of two young full-time workers counts twice. Other
-relatives and roommates are not counted.</li>
+a 1-bedroom while saving. I counted each worker once, so a couple of two young full-time workers appears twice. I left out the earnings of other relatives and roommates.</li>
 <li><b>Starter home:</b> 40th percentile value of 2–3 bedroom homes (mobile homes excluded) owned by householders
 who moved in within 23 months (281,085 records). HUD sets Fair Market Rents at the 40th percentile of
-recent movers’ rents to screen out substandard units; the same cut is used here for owners. Home
-values are in survey-year dollars in the IPUMS file, and each is brought to 2024 prices with the state FHFA house price
-index. IPUMS already states incomes, rents and insurance in 2024 dollars.</li>
+recent movers’ rents to screen out substandard units; I used the same cut for owners. The IPUMS file gives home values in survey-year dollars, and I brought each to 2024 prices with the state FHFA house price index. IPUMS already states incomes, rents and insurance in 2024 dollars.</li>
 <li><b>Can they afford to own:</b> 5% down, 30-year fixed at 6.72%
 (Freddie Mac 2024 average), mortgage insurance at 0.55% of the loan a year for as long as the loan lasts
-(in practice it can be dropped at 20% equity), and the state’s median property-tax rate and median home insurance among
+(in practice the borrower can drop it at 20% equity), and the state’s median property-tax rate and median home insurance among
 all recent buyers of these homes. The payment must be at most 50% of gross pay (Fannie Mae’s automated
-underwriting maximum; no other debts assumed), and after-tax pay minus the payment, maintenance, utilities
+underwriting maximum; I assumed no other debts), and after-tax pay minus the payment, maintenance, utilities
 ($2,499/yr × the state’s BEA utility price level) and living costs must not be negative. This is the
 residual-income approach VA loans use alongside their ratio test.</li>
 <li><b>Owner’s tax deduction:</b> the household itemizes mortgage interest for the first year, property tax and state and
 local income tax when that beats the standard deduction, within the 2024 limits ($10,000 of state and local tax; interest
 on $750,000 of debt). Unmarried partners file two returns and split the costs. It would lower the tax bill of
 66% of workers’ households, by a median of $1,315 a
-year among them. Only federal tax is counted, so the effect is a lower bound. It enters the test of affording to own and
+year among them. I counted only federal tax, so the effect is a lower bound. It enters the test of affording to own and
 not the saving years, when the household still rents.</li>
 <li><b>Maintenance:</b> what owners of bottom-half-value one-family homes report spending (2023 American Housing
 Survey): routine upkeep plus replacements of roofs, siding, windows, plumbing, wiring, heating and cooling, septic,
-water heaters, insulation, flooring, appliances, driveways, fences and kitchen/bath remodels. Dollars by decade built
-($2,400–$3,300 a year), applied to the age mix of each state’s starter homes and scaled by the BEA price level for
-services. These are amounts spent, not amounts needed: owners who defer maintenance pull the average down.</li>
+water heaters, insulation, flooring, appliances, driveways, fences and kitchen/bath remodels. I applied the dollars by decade built ($2,400–$3,300 a year) to the age mix of each state’s starter homes and scaled them by the BEA price level for services. These are amounts spent, not amounts needed: owners who defer maintenance pull the average down.</li>
 <li><b>Can they save what buying takes:</b> after-tax earnings (PolicyEngine-US, 2024 federal + state +
 payroll tax, plus a flat local income tax at the state’s population-weighted average local rate: county rates in
 Maryland and Indiana, major-city rates, statewide averages in Ohio, Pennsylvania, Kentucky and Iowa) minus 12 × the state’s median gross rent for 1-bedroom units of recent
@@ -881,8 +869,7 @@ plus a repair reserve: the extra that 2021–23 buyers spent in their first year
 <li><b>Living costs:</b> BLS Consumer Expenditure Survey, one-person households aged 25–34 (2021–22), minus housing,
 utilities, pensions and Social Security, entertainment, cash contributions, miscellaneous and half of restaurant
 spending; in 2024 dollars.</li>
-<li><b>Uncertainty:</b> 90% intervals from the 80 ACS replicate weights, with housing inputs re-estimated in each
-replicate. AHS sampling error is not included.</li>
+<li><b>Uncertainty:</b> 90% intervals from the 80 ACS replicate weights. I re-estimated the housing inputs in each replicate. The intervals do not include AHS sampling error.</li>
 <li><b>Held constant:</b> earnings, prices and rents in real terms; savings earn nothing; everyone pays their own
 1-bedroom rent, including people who in fact live with parents or roommates.</li>
 </ul>
